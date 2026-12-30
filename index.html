@@ -1,0 +1,280 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Clearfile | Vendor onboarding</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f7fa;color:#152942;font:14px/1.5 system-ui,sans-serif}header{background:white;border-bottom:1px solid #dde4ed}main,header>div{max-width:1150px;margin:auto;padding:0 26px}.row,nav,.tabs{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.between{justify-content:space-between}header>div{height:74px;display:flex;align-items:center;gap:55px}strong{font-size:21px;letter-spacing:-.8px}svg{display:block}nav{height:100%;gap:25px}button,input,textarea,select{font:inherit;color:inherit}button,select{cursor:pointer}button{background:white;border:1px solid #d5dfea;border-radius:9px;padding:9px 14px;font-weight:600;font-size:13px}button:hover{background:#eff5ff}button:disabled{opacity:.6;cursor:wait}nav button{border:0;color:#627086;height:100%;border-radius:0;padding:0 3px;border-bottom:3px solid transparent}nav .active{border-color:#245de4;color:#245de4}h1{font-size:31px;letter-spacing:-1.2px;margin:0 0 3px}h2{font-size:18px;margin:0;letter-spacing:-.4px}p,small,footer{color:#60728a;margin:4px 0;font-size:13px}small{font-size:12px}.hero{margin:32px 0 24px}.layout{display:grid;grid-template-columns:1.14fr 1fr;gap:22px;align-items:start}article,dialog{background:white;border:1px solid #dde4ee;border-radius:16px;box-shadow:0 3px 7px #17345404;padding:24px;min-width:0}article+article{margin-top:16px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}label{display:block;font-size:13px;font-weight:550;min-width:0}input,select,textarea{display:block;width:100%;border:1px solid #d3ddea;border-radius:8px;padding:11px;background:white;font-weight:400;margin-top:6px;font-size:14px}input:focus,select:focus,textarea:focus{outline:2px solid #5888ff}fieldset{border:0;padding:0;margin:0;min-width:0}legend,.eyebrow{color:#526985;letter-spacing:1.4px;font-size:11px;font-weight:700;text-transform:uppercase;padding:0;margin:23px 0 12px}.samples{background:#f0f5ff;border-radius:10px;padding:12px 15px;display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:19px;color:#2651a7;font-weight:600;font-size:13px}.samples select{margin:0;width:55%;padding:8px}.primary{background:#245de4;color:white;border:none;width:100%;font-size:15px;padding:13px;margin-top:22px}.primary:hover{background:#1749c3}.link{border:none;color:#245de4;background:transparent;padding:5px}.step{display:flex;gap:15px;position:relative;padding:0 0 26px;overflow-wrap:anywhere}.step:last-child{padding:0}.step:not(:last-child):before{position:absolute;content:'';top:34px;bottom:0;left:16px;width:2px;background:#e6ebf2}.num{display:grid;place-items:center;flex:none;width:34px;height:34px;border-radius:50%;background:#eef2f7;color:#536579;font-weight:650}.badge{border-radius:20px;padding:5px 11px;font-size:12px;background:#eef2f7;color:#536579;font-weight:650;display:inline-block}.Approved,.Passed{background:#dcf6ed;color:#067653}.Pending{background:#fff1d7;color:#945809}.Rejected{background:#ffe7e8;color:#b43140}.Running{background:#e5eeff;color:#245de4}#steps{margin-top:26px}hr{border:none;border-top:1px solid #e3e9f0;margin:20px 0}footer{padding:20px 0 36px}dialog{max-width:640px;width:94%;max-height:88vh}dialog::backdrop{background:#0c1c3966}textarea{height:165px;margin:12px 0}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:20px}.stats div{background:white;padding:16px;border:1px solid #dde4ed;border-radius:12px}.stats b{display:block;font-size:26px}.record{display:grid;grid-template-columns:2fr 1.4fr 1fr auto;align-items:center;text-align:left;width:100%;border:0;border-top:1px solid #e2e8ef;border-radius:0;padding:16px 2px;gap:10px;overflow-wrap:anywhere}.record span{justify-self:start}#history select{width:auto;margin:0}#history input{width:190px;margin:0}.note{background:#f5f8fc;padding:14px;border-radius:10px;overflow-wrap:anywhere}#output:empty{display:none}[hidden]{display:none!important}
+@media(max-width:790px){.layout{grid-template-columns:1fr}header>div{gap:18px;justify-content:space-between}nav{gap:12px}main,header>div{padding:0 14px}article{padding:18px}.hero{margin:21px 0}h1{font-size:26px}.stats,.record{grid-template-columns:1fr 1fr}.grid{gap:12px}strong{font-size:18px}.row{gap:8px}nav button{font-size:12px}.samples{padding:10px}input{font-size:16px}}
+</style><style>:root{--ink:#122e30;--green:#006854;--line:#d9e3df}
+body{background:#f3f6f4;color:var(--ink);font-family:Inter,"Segoe UI",system-ui,sans-serif}
+header{background:#102f30;border:0;color:white}header>div{height:68px}
+nav button{color:#ccdbd8;background:none}nav button:hover,nav .active{background:none;color:#8cedc1;border-color:#88edbd}
+main,header>div{max-width:1200px}header small{margin-left:auto;color:#adcdc3;letter-spacing:1px;text-transform:uppercase;font-size:10px}
+.hero{margin:26px 0 22px}.hero p{font-size:14px}h1{letter-spacing:-1.4px}h2{letter-spacing:-.6px}small,p,footer{color:#516963}
+article,dialog,.stats div{border-color:var(--line);border-radius:13px;box-shadow:0 3px 6px #17352806}
+button,input,select,textarea{border-color:#cfdbd7;border-radius:7px}button:hover{background:#edf6f1}button:focus-visible,input:focus,select:focus,textarea:focus{outline:2px solid #1a9979}
+.primary{background:var(--green)}.primary:hover{background:#00493c}.link,legend,.eyebrow{color:#006854}.samples,.note{background:#eff6f2;color:#225848}.layout{grid-template-columns:1.06fr 1fr}
+legend{margin-top:18px}.num,.badge{background:#edf2f0;color:#455f57}.Approved,.Passed{background:#dcf6ed;color:#067653}.Pending{background:#fff1d7;color:#945809}.Rejected{background:#ffe7e8;color:#b43140}.Running{background:#e5eeff;color:#245de4}
+#live{border-top:4px solid #14755e}.track{display:flex;gap:6px;margin:19px 0}.track i{height:4px;flex:1;border-radius:5px;background:#e6eeea}.track .done{background:#179170}
+#overview{background:#123738;color:white;position:relative;overflow:hidden}#overview p,#overview small{color:#bad7d0}#overview button{background:none;color:#baf7db;border-color:#54817a}.totals{display:flex;justify-content:space-between;margin-top:14px}.totals b{font-size:24px;display:block}.totals small{font-size:11px}.bar{display:flex;height:7px;background:#365a54;border-radius:6px;overflow:hidden;margin-top:15px}.bar i{height:100%}
+table{table-layout:fixed;border-collapse:collapse;width:100%;font-size:12px;margin:13px 0}td,th{padding:9px 6px;text-align:left;border-bottom:1px solid var(--line);overflow-wrap:anywhere}th{background:#eef5f2}summary{cursor:pointer;font-weight:600;padding:12px 0;color:#006854}.record small{display:block}.record{grid-template-columns:1.6fr 1fr .8fr auto}.banner{padding:12px;background:#f2f6f5;border-radius:8px;margin:12px 0;font-size:13px;overflow-wrap:anywhere}
+#batchInput{font:12px/1.5 monospace;height:230px}#notice{color:#a03524}dialog{width:690px;max-width:94vw}#body{overflow-wrap:anywhere}.draft{white-space:pre-wrap;font:13px/1.6 inherit}#live{scroll-margin-top:12px}#scope{width:auto}#list{padding-top:10px}#trace:empty{display:none}
+@media(max-width:790px){header small{display:none}.layout{grid-template-columns:1fr}.record{grid-template-columns:1fr 1fr}header>div{gap:8px}.hero .row{width:100%}.hero button{flex:1;padding:9px}.stats div{padding:12px}article{padding:16px}nav{gap:8px}nav button{font-size:12px}.samples select{width:57%}#history input{width:100%}}
+@media print{body{background:white}header,footer,.hero,button,form,#overview,#history,.layout>div>article+article,dialog:not([open]){display:none!important}body:has(dialog[open]) #review{display:none}dialog[open]{display:block;position:static;width:100%;max-height:none;max-width:none;overflow:visible;border:none}dialog::backdrop{background:white}.layout{display:block}article{border:none;box-shadow:none}.step{padding-bottom:10px}.draft{white-space:pre-wrap}details>summary{display:none}table,.step{break-inside:avoid}}
+</style>
+<header><div><div class=row><svg width=32 height=32 viewBox="0 0 32 32"><rect width=32 height=32 rx=9 fill="#87efbf"/><path d="M7 11h8l3-3h7M8 18l5 5 11-10" stroke="#102f30" stroke-width=2.6 fill=none stroke-linecap=round stroke-linejoin=round /></svg><strong>Clearfile</strong></div><nav><button id=new class=active>New review</button><button id=runs>Run history</button></nav><small>Procurement &nbsp; / &nbsp; US vendors</small></div></header>
+<main><section id=review><div class="hero row between"><div><h1>Vendor onboarding</h1><p>Check a US supplier’s identity and bank evidence before adding them to procurement.</p></div><div class=row><button id=rules>Policy & records</button><button id=batch>↑ &nbsp; Import batch</button></div></div>
+<div class=layout><article><form id=form novalidate><div class="row between"><h2>Vendor submission</h2><button type=button id=clear class=link>Clear form</button></div>
+<div id=trace></div><div class=samples>Try a scenario<select aria-label="Example submission" id=sample></select></div>
+<fieldset><legend>Business identity</legend><label>Registered legal name<input maxlength=100 placeholder="Business name"></label><div class=grid style="margin-top:16px"><label>Contact email<input type=email maxlength=130 placeholder="ap@company.example"></label><label>US tax ID (EIN)<input maxlength=15 placeholder="XX-XXXXXXX"></label></div></fieldset>
+<fieldset><legend>Bank confirmation</legend><label>Account holder<input maxlength=100 placeholder="Name on bank letter"></label><div class=grid style="margin-top:16px"><label>Last four digits<input inputmode=numeric maxlength=4 placeholder=0000></label><label>Evidence reference<input maxlength=24 placeholder=BK-000></label></div></fieldset>
+<button id=start class=primary>Run verification &nbsp; →</button></form></article>
+<div><article id=live><div class="row between"><h2>Live verification</h2><span class=badge id=status>Ready</span></div><div class=track id=track aria-hidden=true></div><div id=steps aria-live=polite></div><div id=output></div></article>
+<article id=overview></article><article hidden><b>How decisions work</b><p>Matching records pass. Missing or stale evidence goes to review. An inactive entity or a confirmed ownership conflict blocks the submission.</p></article></div></div></section>
+<section hidden id=history><div class="hero row between"><div><h1>Run history</h1><p>Open a review to inspect its evidence, decision and vendor response.</p></div><div class=row><button id=export>Export filtered CSV</button><button id=erase>Clear history</button></div></div><div id=stats class=stats></div><article><div class="row between" style="margin-bottom:15px"><input id=query placeholder="Find vendor, run or batch" aria-label=Search><select id=scope aria-label="Review scope"><option>All runs</option><option>Latest per case</option></select><select id=filter aria-label="Decision filter"><option>All decisions</option><option>Approved</option><option>Pending</option><option>Rejected</option></select></div><p id=count></p><div id=list></div></article></section>
+<footer>Demo environment · Fictional US tax and bank records · Use test data only. The latest 100 reviews stay in this browser. No payments or emails are sent.</footer>
+<dialog id=modal><div class="row between"><h2 id=heading></h2><button id=close>Close</button></div><div id=body></div></dialog></main>
+<script>
+(()=>{
+'use strict'
+// Fictional records stand in for independent tax and bank verification feeds.
+const tax={
+ '00-1458021':['Juniper Works LLC','Active'],
+ '00-1458022':['Juniper West LLC','Active'],
+ '00-1458023':['Beacon Paper Inc','Inactive'],
+ '00-1458024':['Fieldstone Supply Inc','Active']
+}
+const bank={
+ 'BK-401':['Juniper Works, L.L.C.','3812',14],
+ 'BK-402':['Juniper West LLC','3812',7],
+ 'BK-403':['Juniper Works LLC','3812',117],
+ 'BK-404':['Beacon Paper Incorporated','2741',10],
+ 'BK-405':['Fieldstone Supply Inc','1029',3]
+}
+const base=['Juniper Works LLC','ops@juniper.example','00-1458021','Juniper Works, L.L.C.','3812','BK-401']
+const scenarios={
+ 'Clean match':base,
+ 'Wrong owner':[...base.slice(0,5),'BK-402'],
+ 'Stale proof':[...base.slice(0,5),'BK-403'],
+ 'Wrong tax ID':[base[0],base[1],'00-1458022',...base.slice(3)],
+ 'Inactive entity':['Beacon Paper Inc','ap@beacon.example','00-1458023','Beacon Paper Inc','2741','BK-404']
+}
+const titles=['Check submission','Verify tax record','Match bank evidence','Issue decision']
+const normalize=s=>s.toUpperCase().replaceAll('.','').replaceAll(',','').replace(/\s+/g,' ').trim().replace(/ LIMITED LIABILITY COMPANY$/,' LLC').replace(/ INCORPORATED$/,' INC')
+const eq=(a,b)=>normalize(a)===normalize(b)
+function* processVendor(input){
+ const [name,email,id,holder,last,ref]=input.map(x=>x.trim())
+ const issues=[]
+ function issue(reason,action,stop=false){issues.push({reason,action,stop})}
+ function report(from,detail){let items=issues.slice(from);return {state:items.some(i=>i.stop)?'Rejected':items.length?'Pending':'Passed',detail,items}}
+ if(!/[a-z]/i.test(name))issue('Legal name missing or invalid','Supply the registered legal name.')
+ if(!/^[^\s@<>]+@[^\s@<>]+\.[^\s@<>]+$/.test(email))issue('No valid reply address','Provide a valid contact email.')
+ if(!/^\d{2}-\d{7}$/.test(id))issue('EIN missing or malformed','Enter the EIN as XX-XXXXXXX.')
+ if(!/[a-z]/i.test(holder))issue('Missing account title','Supply the account title on your bank letter.')
+ if(!/^\d{4}$/.test(last))issue('Account suffix missing or malformed','Enter the final four account digits.')
+ if(!ref)issue('Missing evidence','Provide a bank confirmation reference.')
+ yield report(0,issues.length?'Please correct the flagged fields.':'All six fields supplied in the expected format.')
+ let n=issues.length
+ const t=Object.hasOwn(tax,id)?tax[id]:null
+ if(!t)issue('No matching tax record','Provide current tax registration evidence for manual review.')
+ else{
+ if(t[1]!=='Active'&&eq(name,t[0]))issue('Registration is inactive','Resolve the registration status before reapplying.',true)
+ if(name&&!eq(name,t[0]))issue('Legal name conflicts with the EIN record','Confirm the registered entity and submit its matching EIN.')
+ }
+ yield report(n,t?t.join(' · '):'No entry in the demo register.')
+ n=issues.length
+ const b=Object.hasOwn(bank,ref.toUpperCase())?bank[ref.toUpperCase()]:null
+ if(!b)issue('Bank confirmation unavailable','Request a verifiable bank letter with a valid reference.')
+ else{
+ if(b[2]>90)issue('Evidence is older than 90 days','Request a new bank confirmation issued within 90 days.')
+ if(last&&b[1]!==last)issue('Account digits do not match','Correct the final four digits or replace the bank confirmation.')
+ if(holder&&!eq(holder,b[0]))issue('Declared account title differs from bank evidence','Supply a confirmation matching the declared account title.')
+ if(t&&name&&eq(name,t[0])&&!eq(t[0],b[0])&&b[2]<=90)issue('Bank owner differs from the registered vendor','Reapply with bank evidence in the registered entity’s name or contact procurement for an ownership review.',true)
+ }
+ yield report(n,b?b[0]+' · •••• '+b[1]+' · '+b[2]+' days old':'No matching bank reference.')
+ const state=issues.some(i=>i.stop)?'Rejected':issues.length?'Pending':'Approved'
+ const message='Hello'+(name?' '+name:'')+',\n\nYour vendor application is '+state.toLowerCase()+'. '+(issues.length?(state==='Rejected'?'This submission is closed.':'We need additional information to continue.')+'\n\n'+issues.map(i=>'• '+i.action).join('\n')+'\n\nUse the secure onboarding channel for corrections. Do not email bank details.':'No further information is needed for this review.')+'\n\nProcurement team'
+ yield {state,detail:state==='Approved'?'Identity and bank evidence agree.':state==='Rejected'?'Submission blocked. Review the evidence before accepting a new application.':'Awaiting corrections. Run the updated submission again.',items:[],message}
+}
+
+const columns=['name','email','ein','holder','last4','reference']
+function readBatch(raw){
+ const rows=JSON.parse(raw)
+ if(!Array.isArray(rows)||!rows.length||rows.length>25)throw Error('Choose a JSON array of 1–25 submissions.')
+ return rows.map((row,i)=>{
+ if(!row||typeof row!=='object'||Array.isArray(row)||!Object.keys(row).length||Object.keys(row).some(k=>!columns.includes(k)))throw Error('Record '+(i+1)+' has unexpected fields. Check the template.')
+ return columns.map((k,j)=>{
+ const v=Object.hasOwn(row,k)?row[k]:''
+ if(typeof v!=='string'||v.length>[100,130,15,100,4,24][j]||/[\u0000-\u001f]/.test(v))throw Error('Check '+k+' in record '+(i+1)+'. Use short, single-line text values.')
+ return v.trim()
+ })
+ })
+}
+const sampleBatch=JSON.stringify(Object.values(scenarios).map(v=>Object.fromEntries(columns.map((k,i)=>[k,v[i]]))),null,2)
+
+const $=id=>document.getElementById(id), fields=[...document.querySelectorAll('form input')]
+const esc=v=>String(v).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
+const badge=s=>'<span class="badge '+s+'">'+s+'</span>'
+const key='clearfile.v1'
+let history=[],busy=false,sourceRun=null,visible=[]
+try{history=JSON.parse(localStorage.getItem(key)||'[]')}catch{}
+function save(){try{localStorage.setItem(key,JSON.stringify(history))}catch{alert('Storage unavailable. Export your review before closing.')}}
+const labels=['Legal name','Contact','EIN','Account holder','Last four','Bank reference']
+const notes=['Check required fields and formats.','Compare the legal name and entity status.','Check ownership, account digits and evidence age.','Explain the result and prepare a reply.']
+function steps(log,active=false){
+return titles.map((title,i)=>{
+const r=log[i],s=r?.state||(active&&i===log.length?'Running':'')
+return '<div class=step><div class="num '+s+'">'+(s==='Passed'?'✓':i+1)+'</div><div style="flex:1"><div class="row between"><b>'+title+'</b>'+(s?badge(s):'')+'</div><p>'+esc(r?.detail||notes[i])+'</p>'+(r?.items.map(x=>'<p style="color:'+(x.stop?'#b43140':'#945809')+'">• '+esc(x.reason)+'</p>').join('')||'')+'</div></div>'
+}).join('')
+}
+function status(s){$('status').className='badge '+s;$('status').textContent=s}
+function reset(){progress(0);status('Ready');$('steps').innerHTML=steps([]);$('output').replaceChildren()}
+function fill(data,source=null){sourceRun=source;$('trace').innerHTML=source?'<div class=banner>Rechecking '+esc(source.id)+' · '+esc(source.state)+'</div>':'';fields.forEach((f,i)=>f.value=data[i]||'');reset()}
+for(const k of [...Object.keys(scenarios),'Custom submission'])$('sample').add(new Option(k,k))
+$('sample').onchange=()=>fill(scenarios[$('sample').value]||[])
+$('clear').onclick=()=>{$('sample').value='Custom submission';fill([]);fields[0].focus()}
+fields.forEach(x=>x.oninput=()=>{$('sample').value='Custom submission';reset()})
+fill(scenarios['Clean match'])
+function show(title,html){$('heading').textContent=title;$('body').innerHTML=html;$('modal').showModal();$('modal').scrollTop=0}
+$('close').onclick=()=>$('modal').close()
+$('rules').onclick=()=>show('Review policy & records','<p>US business vendors only · Demo policy v2</p><hr><b>Approve only when every check passes.</b><p>We compare names without case, commas, periods or extra spaces. LLC and Limited Liability Company are equivalent, as are Inc and Incorporated. Other differences need review.</p><p>Missing or inconsistent fields, unknown records and evidence older than 90 days stay pending. An inactive registration matching the declared vendor or a current bank confirmation naming another owner for a matched entity rejects this submission, even with other missing fields. Rejection is not a finding of fraud.</p><p>These fictional snapshots stand in for independent checks. A reference looks up a record, not a document upload. The age is fixed at the snapshot date. Email format does not prove ownership. Approval is a demo decision only.</p><h3>Tax register</h3>'+Object.entries(tax).map(([k,v])=>'<p>'+k+' · '+v.join(' · ')+'</p>').join('')+'<h3>Bank confirmations</h3>'+Object.entries(bank).map(([k,v])=>'<p>'+k+' · '+v[0]+' · •••• '+v[1]+' · '+v[2]+' days old</p>').join(''))
+function download(name,data){
+const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([data],{type:'text/plain;charset=utf-8'}));a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)
+}
+function output(el,r){
+el.innerHTML='<hr><div class="row between"><b>Vendor reply</b><small>'+r.id+'</small></div><p>Draft for '+esc(r.input.Contact||'contact not supplied')+'</p><textarea aria-label="Vendor reply" readonly></textarea><div class=row><button>Save reply (.txt)</button><button>Export audit (.json)</button></div>'
+const msg=r.log[3].message
+el.querySelector('textarea').outerHTML='<div class="banner draft">'+esc(msg)+'</div>'
+const details=document.createElement('div')
+details.innerHTML='<h3>'+esc(r.input['Legal name']||'Unnamed vendor')+'</h3><small>'+esc(r.id)+' · '+new Date(r.time).toLocaleString()+'</small>'+comparison(r)
+el.prepend(details)
+const buttons=el.querySelectorAll('button')
+buttons[0].onclick=()=>download(r.id+'.txt',msg)
+buttons[1].onclick=()=>download(r.id+'.json',JSON.stringify(r,null,2))
+const printBtn=document.createElement('button')
+printBtn.textContent='Print report'
+printBtn.onclick=()=>window.print()
+buttons[1].after(printBtn)
+}
+$('form').onsubmit=async e=>{
+e.preventDefault();if(busy)return
+busy=true;reset()
+const data=fields.map(f=>f.value.trim()),log=[]
+const lock=[...document.querySelectorAll('form input,form button,form select,nav button,#batch')]
+lock.forEach(x=>x.disabled=true);$('start').textContent='Verifying…'
+if(innerWidth<791)$('live').scrollIntoView({behavior:'smooth'})
+try{
+const generator=processVendor(data)
+for(let i=0;i<4;i++){
+ progress(i);status('Running');$('steps').innerHTML=steps(log,true)
+ // Pace the local checks so each real step can be followed during a live demo.
+ await new Promise(resolve=>setTimeout(resolve,400))
+ log.push({...generator.next().value,at:new Date().toISOString()})
+}
+const r=record(data,log,sourceRun)
+progress(4)
+$('steps').innerHTML=steps(log);status(r.state);output($('output'),r)
+storeRuns([r]);sourceRun=null;$('trace').replaceChildren()
+} catch(error){status('Error');$('output').textContent='Review interrupted. Please retry in an up-to-date browser.';console.error(error)}
+finally{busy=false;lock.forEach(x=>x.disabled=false);$('start').textContent='Run verification →'}
+}
+function render(){
+$('stats').innerHTML=['Total runs','Approved','Pending','Rejected'].map((s,i)=>'<div>'+s+'<b>'+history.filter(r=>!i||r.state===s).length+'</b></div>').join('')
+$('list').replaceChildren()
+visible=[]
+const cases=new Set()
+history.forEach(r=>{
+if($('scope').selectedIndex&&cases.has(r.caseId||r.id))return
+cases.add(r.caseId||r.id)
+if(($('filter').selectedIndex&&$('filter').value!==r.state)||!(r.id+' '+(r.batch||'')+' '+(r.caseId||r.id)+' '+r.input['Legal name']).toLowerCase().includes($('query').value.toLowerCase()))return
+visible.push(r);const btn=document.createElement('button');btn.className='record'
+btn.innerHTML='<div>'+esc(r.input['Legal name']||'Unnamed vendor')+'<br><small>'+(r.previous?'↳ ':'')+r.id+'</small></div><small>'+new Date(r.time).toLocaleString()+'</small>'+badge(r.state)+'<span>View →</span>'
+btn.onclick=()=>{
+show(r.id+' · '+r.state,'<p>'+new Date(r.time).toLocaleString()+' · '+r.policy+'</p><div class=note>'+Object.entries(r.input).map(([k,v])=>esc(k)+' — '+esc(v||'Missing')).join('<br>')+'</div><br>'+steps(r.log)+'<div id=old></div><button class=primary id=edit>Edit and recheck →</button>')
+output($('old'),r);$('edit').onclick=()=>{$('modal').close();$('new').click();$('sample').value='Custom submission';fill(labels.map(l=>r.input[l]),r)}
+}
+$('list').append(btn)
+})
+$('count').textContent=visible.length+' matching reviews';$('export').disabled=!visible.length;if(!$('list').children.length)$('list').textContent=history.length?'No reviews match these filters.':'Run a verification to see your first decision here.'
+}
+$('scope').onchange=$('query').oninput=$('filter').onchange=render
+$('erase').onclick=()=>{if(history.length&&confirm('Delete all saved reviews from this browser?')){history=[];save();render();fill([]);overview();$('sample').value='Custom submission'}}
+for(const id of ['runs','new'])$(id).onclick=()=>{const h=id==='runs';$('history').hidden=!h;$('review').hidden=h;$('runs').classList.toggle('active',h);$('new').classList.toggle('active',!h);if(h)render();scrollTo(0,0)}
+
+function progress(n){
+ $('track').innerHTML=Array.from({length:4},(_,i)=>'<i class="'+(i<n?'done':'')+'"></i>').join('')
+}
+function record(data,log,prev=null,batch=null){
+ const id='CF-'+crypto.randomUUID().slice(0,8).toUpperCase()
+ const input=Object.fromEntries(labels.map((x,i)=>[x,data[i]]))
+ const t=Object.hasOwn(tax,data[2])?tax[data[2]]:null
+ const b=bank[data[5].toUpperCase()]||null
+ return {id,caseId:prev?.caseId||prev?.id||id,previous:prev?.id||null,
+ changes:prev?labels.filter(k=>input[k]!==prev.input[k]).map(k=>({field:k,before:prev.input[k],after:input[k]})):[],
+ batch,time:new Date().toISOString(),policy:'US-demo-v2',input,log,state:log[3].state,
+ evidence:{tax:t,bank:b,maxAgeDays:90}}
+}
+function storeRuns(runs){
+ history=[...runs,...history].slice(0,100);save();overview()
+}
+function comparison(r){
+ if(!r.evidence)return ''
+ const {tax:t,bank:b}=r.evidence
+ const f=r.input
+ const rows=[['Entity',f['Legal name'],t?.[0]],['Bank owner',f['Account holder'],b?.[0]],['Last four',f['Last four'],b?.[1]],['Age','≤ 90 days',b?b[2]+' days':'Unavailable']]
+ const changes=r.previous?'<div class=banner>Recheck of '+esc(r.previous)+' · '+(r.changes.length?r.changes.map(x=>esc(x.field)+' — '+esc(x.before||'blank')+' → '+esc(x.after||'blank')).join('<br>'):'No fields changed')+'</div>':''
+ return changes+'<table><tr><th>Check</th><th>Form / rule</th><th>Evidence</th></tr>'+rows.map(row=>'<tr>'+row.map(v=>'<td>'+esc(v||'—')+'</td>').join('')+'</tr>').join('')+'</table>'
+}
+function overview(){
+ const states=['Approved','Pending','Rejected'],colors=['#72e4b2','#ffcc78','#fd9999']
+ const counts=states.map(s=>history.filter(r=>r.state===s).length)
+ $('overview').innerHTML='<div class="row between"><h2>Review activity</h2><button id=all>View history →</button></div><div class=totals>'+['Total runs',...states].map((s,i)=>'<div><b style="color:'+(colors[i-1]||'white')+'">'+[history.length,...counts][i]+'</b><small>'+s+'</small></div>').join('')+'</div><div class=bar>'+counts.map((c,i)=>'<i style="width:'+100*c/(history.length||1)+'%;background:'+colors[i]+'"></i>').join('')+'</div>'
+ $('all').onclick=()=>$('runs').click()
+}
+overview()
+function csvCell(value){
+ const v=String(value??'')
+ return '"'+(/^[\s]*[=+@-]/.test(v)?"'":'')+v.replaceAll('"','""')+'"'
+}
+$('export').onclick=()=>{
+ const rows=visible.map(r=>[r.id,r.caseId||r.id,r.previous,r.batch,r.time,r.input['Legal name'],r.state,r.log.flatMap(l=>l.items.map(i=>i.reason)).join(' | ')])
+ download('Clearfile-reviews.csv',[['Run','Case','Prior run','Batch','UTC','Vendor','Decision','Reasons'],...rows].map(row=>row.map(csvCell).join(',')).join('\r\n'))
+}
+$('batch').onclick=()=>{
+ show('Import submissions','<p>Paste a JSON array or open a file. Up to 25 submissions, 64 KB. Use fictional details only. Missing fields will be flagged.</p><div class=row><button id=example>Load 5 examples</button><button id=template>Save template</button></div><input type=file id=file accept=".json" aria-label="Submission file"><textarea id=batchInput aria-label="Submission JSON" placeholder="Paste JSON here"></textarea><p id=notice role=alert></p><button class=primary id=go>Review batch →</button>')
+ const input=$('batchInput'),note=$('notice')
+ $('example').onclick=()=>{input.value=sampleBatch;note.textContent=''}
+ $('template').onclick=()=>download('vendors.json',sampleBatch)
+ $('file').onchange=async e=>{
+ const f=e.target.files[0];if(!f)return
+ input.value=''
+ try{if(f.size>65536)throw Error('Choose a file under 64 KB.');input.value=await f.text();note.textContent=''}catch(err){note.textContent=err.message}
+ }
+ $('go').onclick=async()=>{
+ let rows
+ try{
+ if(new Blob([input.value]).size>65536)throw Error('Batch exceeds 64 KB.')
+ rows=readBatch(input.value)
+ }catch(err){note.textContent=err instanceof SyntaxError?'Invalid JSON. Check commas and quotation marks.':err.message;return}
+ const batch='B-'+crypto.randomUUID().slice(0,6)
+ const results=[]
+ $('modal').oncancel=e=>e.preventDefault()
+ $('close').disabled=true
+ try{
+ $('body').innerHTML='<div id=batchLive></div><div id=batchResults></div>'
+ for(const row of rows){
+ const log=[]
+ for(const item of processVendor(row)){
+ log.push({...item,at:new Date().toISOString()})
+ $('batchLive').innerHTML='<h3>'+ (results.length+1)+' / '+rows.length+' · '+esc(row[0]||'Unnamed vendor')+'</h3>'+steps(log,true)
+ await new Promise(resolve=>setTimeout(resolve,120))
+ }
+ const r=record(row,log,null,batch);results.push(r)
+ $('batchResults').insertAdjacentHTML('beforeend','<p>'+badge(r.state)+' '+esc(row[0]||'Unnamed vendor')+'</p>')
+ }
+ storeRuns(results);$('batchLive').innerHTML='<p>'+results.length+' reviews saved · '+batch+'</p>'
+ $('body').insertAdjacentHTML('beforeend','<button id=openBatch class=primary>Open batch in history →</button>')
+ $('openBatch').onclick=()=>{$('modal').close();$('scope').selectedIndex=$('filter').selectedIndex=0;$('query').value=batch;$('runs').click()}
+ }finally{$('close').disabled=false;$('modal').oncancel=null}
+ }
+}
+
+})();
+</script></html>
