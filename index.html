@@ -144,11 +144,53 @@ h2{font-size:19px}fieldset{margin-top:17px}legend{margin-bottom:9px}.grid{margin
 #live[data-state=Running] .track i:not(.done):first-child,#live[data-state=Running] .track .done+i:not(.done){background:linear-gradient(90deg,#e4ede6,#70a995,#e4ede6);background-size:200% 100%;animation:sweep 1.2s linear infinite}
 @keyframes sweep{to{background-position:-200% 0}}
 @media(prefers-reduced-motion:reduce){#live .track i{animation:none!important}}
-</style><header><div><div class=brand><svg viewBox="0 0 40 40" width="38" height="38" aria-hidden="true"><path fill="#0c554e" d="M2 12a4 4 0 0 1 4-4h10l5 5h15L26 32H5a3 3 0 0 1-3-3Z"/><path fill="#77b3a0" d="M4 32l8-15h27l-8 15Z"/><path fill="#f7f6ef" d="m15 24 4 4 11-11h-5l-6 6-1-1Z"/></svg>Clearfile</div><nav><button id=new class=active><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M4 4h16v16H4z M8 12h8 M12 8v8"/></svg>New review</button><button id=runs><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M3 12a9 9 0 1 0 3-6.7L3 8m0-5v5h5 M12 7v5l4 2"/></svg>Run history</button><button id=queue><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M3 13l3-8h12l3 8v6H3z M3 13h5l2 3h4l2-3h5"/></svg>Action queue</button></nav><div class=right><span class=env>Demo</span><button id=account><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M4 7h16M4 17h16 M9 4v6 M15 14v6"/></svg>Workspace</button></div></div></header><main><div role=status id=alert></div><section id=review><div class="hero row between"><div><h1>Vendor review</h1><p>Check business registration and bank ownership before onboarding.</p></div><div class=row><button id=rules><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M12 3l8 3v5q0 6-8 10-8-4-8-10V6z M8.5 11l2.4 2.4 4.7-5"/></svg>Review rules</button><button id=batch><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M3 14v6h18v-6 M12 15V3 M7 8l5-5 5 5"/></svg>Import JSON</button></div></div>
+.mobileArt{display:none}
+#form{scroll-margin-top:12px}
+#insights{color:white;background:linear-gradient(113deg,#0b3736,#175a50);padding:23px 27px 17px}
+.caseMetrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.caseMetrics>div+div{border-left:1px solid #ffffff29;padding-left:24px}
+#insights .caseMetrics small{color:#daece2;font-size:13px}
+#insights .caseMetrics b{font:normal 32px/1.2 var(--serif);margin-top:2px}
+.waiting{padding-top:13px;margin-top:15px;border-top:1px solid #ffffff30;font-size:13px;color:#e7f2eb;overflow-wrap:anywhere}
+#insights .waiting b{display:inline;line-height:1.3;font-family:inherit;font-weight:600;font-size:12px;color:#ffdb97;letter-spacing:0;margin-right:10px}
+.stats>div{display:flex;align-items:center;justify-content:space-between;gap:6px;border-radius:14px;padding:15px 18px}
+.stats b{font-size:25px}
+.queue .stats{display:none}.queue #insights{margin-bottom:17px}
+.record{grid-template-columns:1.5fr 1.8fr .7fr auto}
+.reason{font-weight:450}
+#history article:last-child{padding-top:20px}
+#history #query{width:min(320px,100%)}
+#hint{font-size:13px}
+@media(min-width:791px) and (max-height:780px){
+header>div{height:58px}.hero{margin:16px 0}.hero h1{font-size:40px}.hero p{margin-top:4px}.layout>article{padding:16px 22px}
+#choices{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:9px;margin-top:10px}
+#choices>.row{order:2}#choices b{display:none}
+#presets{flex:1;margin:0}#presets button{font-size:12px;padding:8px 3px}
+fieldset{margin-top:11px}legend{margin-bottom:5px}
+.grid{margin-top:8px}input{padding:7px 10px}.primary{margin-top:11px;padding:11px}details{margin-top:11px}summary{padding:10px 0}
+#steps{padding-block:17px}.step{padding-bottom:14px}#hint{padding:12px 21px}
+#visual{min-height:141px;padding:20px 24px}
+}
+@media(min-width:791px) and (max-width:1020px) and (max-height:780px){#presets button:before{display:none}#presets button{font-size:11px;white-space:normal}.samples:before{content:"More ⌄"}}
+@media(min-width:791px) and (max-height:675px){.launch{position:sticky;bottom:0;background:linear-gradient(transparent,white 25%);padding:4px 0 9px;z-index:1}}
+@media(max-width:790px){
+#review .hero{margin:15px 0;gap:12px}
+#review .hero>div:first-child:has(.mobileArt){width:100%;background:#0b3736;position:relative;isolation:isolate;border-radius:17px;overflow:hidden;color:white;padding:20px 16px;min-height:120px;display:flex;justify-content:center;flex-direction:column}
+.mobileArt{display:block;position:absolute;inset:0;z-index:-1}
+.mobileArt:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#102e305e 35%,transparent 80%)}
+#review .hero:has(.mobileArt) h1{font-size:clamp(28px,7.9vw,38px);text-shadow:0 1px 5px #0f2a29}
+#review .hero:has(.mobileArt) p{color:#eff8ef;max-width:58%;font-size:12px;line-height:1.45;text-shadow:0 1px 4px #082020}
+#insights{padding:17px}.caseMetrics{grid-template-columns:1fr 1fr;gap:12px}
+#insights .caseMetrics small{font-size:12px}
+.caseMetrics>div+div{padding-left:12px}.caseMetrics>div:nth-child(3){border:0;padding-left:0}
+#insights .caseMetrics b{font-size:26px}.stats>div{padding:12px;font-size:12px}
+.record{grid-template-columns:1fr 1fr}.record .reason{font-size:12px}.record small{font-size:11px}
+}
+</style><header><div><div class=brand><svg viewBox="0 0 40 40" width="38" height="38" aria-hidden="true"><path fill="#0c554e" d="M2 12a4 4 0 0 1 4-4h10l5 5h15L26 32H5a3 3 0 0 1-3-3Z"/><path fill="#77b3a0" d="M4 32l8-15h27l-8 15Z"/><path fill="#f7f6ef" d="m15 24 4 4 11-11h-5l-6 6-1-1Z"/></svg>Clearfile</div><nav><button id=new class=active><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M4 4h16v16H4z M8 12h8 M12 8v8"/></svg>New review</button><button id=runs><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M3 12a9 9 0 1 0 3-6.7L3 8m0-5v5h5 M12 7v5l4 2"/></svg>Run history</button><button id=queue><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M3 13l3-8h12l3 8v6H3z M3 13h5l2 3h4l2-3h5"/></svg>Action queue</button></nav><div class=right><span class=env>Demo</span><button id=account><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M4 7h16M4 17h16 M9 4v6 M15 14v6"/></svg>Workspace</button></div></div></header><main><div role=status id=alert></div><section id=review><div class="hero row between"><div><h1>Vendor review</h1><p>Verify the business and its bank account before onboarding.</p></div><div class=row><button id=rules><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M12 3l8 3v5q0 6-8 10-8-4-8-10V6z M8.5 11l2.4 2.4 4.7-5"/></svg>Review rules</button><button id=batch><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M3 14v6h18v-6 M12 15V3 M7 8l5-5 5 5"/></svg>Import batch</button></div></div>
 <div class=layout><article><form id=form novalidate><div class="row between formhead"><h2>Vendor details</h2><button id=clear type=button class=link>＋ Blank form</button></div>
 <div id=choices><div class="row between"><b>Try an example</b><div class=samples><select aria-label="Example submission" id=sample></select></div></div><div id=presets></div></div>
-<div id=trace></div><fieldset><legend><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M5 3h9l5 5v13H5zM14 3v6h5 M9 13h6M9 17h4"/></svg>Business identity</legend><label>Legal business name<input maxlength=100 placeholder="Business name"></label><div class=grid ><label>Contact email<input type=email maxlength=130 placeholder="ap@company.example"></label><label>Employer ID (EIN)<input maxlength=15 placeholder="XX-XXXXXXX"></label></div></fieldset>
-<fieldset><legend><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M2 9l10-6 10 6H2z M6 12v6M12 12v6M18 12v6M3 21h18"/></svg>Bank details</legend><label>Account holder<input maxlength=100 placeholder="Name on bank letter"></label><div class=grid ><label>Account last four<input inputmode=numeric maxlength=4 placeholder=0000></label><label>Bank letter reference<input maxlength=24 placeholder=BK-000></label></div></fieldset>
+<div id=trace></div><fieldset><legend><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M5 3h9l5 5v13H5zM14 3v6h5 M9 13h6M9 17h4"/></svg>Business identity</legend><label>Legal business name<input maxlength=100 placeholder="Business name"></label><div class=grid ><label>Contact email<input type=email maxlength=130 placeholder="ap@company.example"></label><label>Tax ID (EIN)<input maxlength=15 placeholder="XX-XXXXXXX"></label></div></fieldset>
+<fieldset><legend><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M2 9l10-6 10 6H2z M6 12v6M12 12v6M18 12v6M3 21h18"/></svg>Bank details</legend><label>Account holder<input maxlength=100 placeholder="Name on bank letter"></label><div class=grid ><label>Last four digits<input inputmode=numeric maxlength=4 placeholder=0000></label><label>Bank letter reference<input maxlength=24 placeholder=BK-000></label></div></fieldset>
 <details id=docs><summary><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M3 14v6h18v-6 M12 15V3 M7 8l5-5 5 5"/></svg>Add documents <small>PDF · JPG · PNG · TXT</small></summary><p>Use fictional documents only. Extracted text goes to the review server. Original files stay on this device.</p><div class=grid><label>Tax registration<input type=file id=Tax accept=".pdf,.jpg,.jpeg,.png,.txt"></label><label>Bank confirmation<input type=file id=Bank accept=".pdf,.jpg,.jpeg,.png,.txt"></label></div>
 <div id=docStatus role=status></div><div id=readout></div><div class=row id=examples><button type=button id=demo>Load sample PDFs</button><button type=button id=ocr>Try scanned letter</button><a download href="data:application/pdf;base64,JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3VyY2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAovQmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEgL1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9udCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9TdWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMgOCAwIFIgL01lZGlhQm94IFsgMCAwIDU0MCAzMDAgXSAvUGFyZW50IDcgMCBSIC9SZXNvdXJjZXMgPDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1hZ2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2JqCjUgMCBvYmoKPDwKL1BhZ2VNb2RlIC9Vc2VOb25lIC9QYWdlcyA3IDAgUiAvVHlwZSAvQ2F0YWxvZwo+PgplbmRvYmoKNiAwIG9iago8PAovQXV0aG9yIChhbm9ueW1vdXMpIC9DcmVhdGlvbkRhdGUgKEQ6MjAyNjEyMzAyMDMzMzMrMDAnMDAnKSAvQ3JlYXRvciAoYW5vbnltb3VzKSAvS2V5d29yZHMgKCkgL01vZERhdGUgKEQ6MjAyNjEyMzAyMDMzMzMrMDAnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExhYiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAodW5zcGVjaWZpZWQpIC9UaXRsZSAoRmljdGlvbmFsIHN1cHBsaWVyIGV2aWRlbmNlKSAvVHJhcHBlZCAvRmFsc2UKPj4KZW5kb2JqCjcgMCBvYmoKPDwKL0NvdW50IDEgL0tpZHMgWyA0IDAgUiBdIC9UeXBlIC9QYWdlcwo+PgplbmRvYmoKOCAwIG9iago8PAovRmlsdGVyIFsgL0FTQ0lJODVEZWNvZGUgL0ZsYXRlRGVjb2RlIF0gL0xlbmd0aCAzMzYKPj4Kc3RyZWFtCkdhcm88OkpcaG0mQjQsOidecXRHL2olTzZRJzRhQjtkRVQwUmgxWD89ZGloIlYtcTBcR00sPDcidURaLW0oVzRAUjM+KypqUTooYTREQmFhIVxzPE8nU2xgbStqdXNEO1s9YCVJR20lYWNITVhZJykqUHFLP19LRDJSbSohQEYybihfQ1dQO2A0alxMY1kpYDg2SiZgcHE4ISxpRWp0Ti9JRyROZmNzLF9dZDMsIlY5WE9IPSZQNVsiJmgsKHI8MlJfZTFqTnFNR2tsNyJjTGI1SnJSVk5PL00/T0JnXTlLXFBiXiorR3Q1W3JQWUQsQ1YqRjIwXVc+XlldQTtMaiNTWj9eZjNNczo+TVRBQW1jazFvXHEhIk0sWWYrOWFqUmA6Q0IhcTArb2wtLUVPTmVIPkpBKiw+PTFuMlNZWFRRO1k+JGwiN0hKX0h1N2F+PmVuZHN0cmVhbQplbmRvYmoKeHJlZgowIDkKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDYxIDAwMDAwIG4gCjAwMDAwMDAxMDIgMDAwMDAgbiAKMDAwMDAwMDIwOSAwMDAwMCBuIAowMDAwMDAwMzIxIDAwMDAwIG4gCjAwMDAwMDA1MTQgMDAwMDAgbiAKMDAwMDAwMDU4MiAwMDAwMCBuIAowMDAwMDAwODYyIDAwMDAwIG4gCjAwMDAwMDA5MjEgMDAwMDAgbiAKdHJhaWxlcgo8PAovSUQgCls8N2M5ZmNjYjUzOWQxNDk1YmE5NzczZWU2MzcxYTM5ODg+PDdjOWZjY2I1MzlkMTQ5NWJhOTc3M2VlNjM3MWEzOTg4Pl0KJSBSZXBvcnRMYWIgZ2VuZXJhdGVkIFBERiBkb2N1bWVudCAtLSBkaWdlc3QgKG9wZW5zb3VyY2UpCgovSW5mbyA2IDAgUgovUm9vdCA1IDAgUgovU2l6ZSA5Cj4+CnN0YXJ0eHJlZgoxMzQ3CiUlRU9GCg==">Tax PDF</a><a download href="data:application/pdf;base64,JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3VyY2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAovQmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEgL1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9udCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9TdWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMgOCAwIFIgL01lZGlhQm94IFsgMCAwIDU0MCAzMDAgXSAvUGFyZW50IDcgMCBSIC9SZXNvdXJjZXMgPDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1hZ2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2JqCjUgMCBvYmoKPDwKL1BhZ2VNb2RlIC9Vc2VOb25lIC9QYWdlcyA3IDAgUiAvVHlwZSAvQ2F0YWxvZwo+PgplbmRvYmoKNiAwIG9iago8PAovQXV0aG9yIChhbm9ueW1vdXMpIC9DcmVhdGlvbkRhdGUgKEQ6MjAyNjEyMzAyMDMzMzMrMDAnMDAnKSAvQ3JlYXRvciAoYW5vbnltb3VzKSAvS2V5d29yZHMgKCkgL01vZERhdGUgKEQ6MjAyNjEyMzAyMDMzMzMrMDAnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExhYiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAodW5zcGVjaWZpZWQpIC9UaXRsZSAoRmljdGlvbmFsIHN1cHBsaWVyIGV2aWRlbmNlKSAvVHJhcHBlZCAvRmFsc2UKPj4KZW5kb2JqCjcgMCBvYmoKPDwKL0NvdW50IDEgL0tpZHMgWyA0IDAgUiBdIC9UeXBlIC9QYWdlcwo+PgplbmRvYmoKOCAwIG9iago8PAovRmlsdGVyIFsgL0FTQ0lJODVEZWNvZGUgL0ZsYXRlRGVjb2RlIF0gL0xlbmd0aCAzMzUKPj4Kc3RyZWFtCkdhcm88NXU1P18mO0JUTyglOChIUUNWYStiLGx0bDYuWFcmLUI2J0NEUkNabVpiWlRiPVlXM3BSRVFYb2h0dThAI2Y3PlBma3VAN0A5YUEiVGZRIWlgX1s7WSQ6Nkk5YVEyKmkjMCtjUSkzXDFcMk0nRUI3WS5uXnMqPXMnbVola0AwS0RHUzQuWXBkIyM+Qk8oMD1YSzJKPD9Fb2xmKlZxblpOKV1nSWQ+JWNRTTY4O0J1J1AvP0hQLFVNTjZDImorJlpjQ2hpblk1Q1olZ1VSNUM1W0RCUmlTO3BUMS9aJGA5W2Y5ZyRSL3IjQTkmMGlyQVpxbyhuWD5bKzImKDFNIlt1PU86dUFoanNbPlVRQC5zKmRxQ2o9Tm88aS5UOzFIcVkyPVchK1hWTFs2ZTAkUUEpRFRXLWtdX2paVFZBNStncFpwXT4xOUNuOn4+ZW5kc3RyZWFtCmVuZG9iagp4cmVmCjAgOQowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwNjEgMDAwMDAgbiAKMDAwMDAwMDEwMiAwMDAwMCBuIAowMDAwMDAwMjA5IDAwMDAwIG4gCjAwMDAwMDAzMjEgMDAwMDAgbiAKMDAwMDAwMDUxNCAwMDAwMCBuIAowMDAwMDAwNTgyIDAwMDAwIG4gCjAwMDAwMDA4NjIgMDAwMDAgbiAKMDAwMDAwMDkyMSAwMDAwMCBuIAp0cmFpbGVyCjw8Ci9JRCAKWzw2YmRlOTlkY2Y3M2Y1OTRhMTJlZTgyMGMxNGFlYjY1ZT48NmJkZTk5ZGNmNzNmNTk0YTEyZWU4MjBjMTRhZWI2NWU+XQolIFJlcG9ydExhYiBnZW5lcmF0ZWQgUERGIGRvY3VtZW50IC0tIGRpZ2VzdCAob3BlbnNvdXJjZSkKCi9JbmZvIDYgMCBSCi9Sb290IDUgMCBSCi9TaXplIDkKPj4Kc3RhcnR4cmVmCjEzNDYKJSVFT0YK">Bank PDF</a></div></details>
 <div class=launch><button id=start class=primary>Run verification →</button></div></form></article>
@@ -202,6 +244,13 @@ for(let layer=0;layer<2;layer++){
 }
 for(const [x,y,s] of [[648,66,1],[678,53,.71],[660,47,.44],[610,80,.48]])birds+='<path transform="translate('+x+' '+y+') scale('+s+')" d="M-14 -6Q-4 -6 0 0Q5 -10 14 -10Q5 -7 0 4Q-6 -4 -14 -6" fill="#123b3e"/>'
 root.innerHTML='<svg viewBox="0 0 1000 314" preserveAspectRatio="none" width="100%" height="100%"><defs><linearGradient id="dawn" x2="0" y2="1"><stop stop-color="#57918a"/><stop offset=".32" stop-color="#f8d49a"/><stop offset="1" stop-color="#ed8860"/></linearGradient><radialGradient id="sunlight"><stop stop-color="#ffecb7"/><stop offset="1" stop-color="#ffc372" stop-opacity="0"/></radialGradient><linearGradient id="lake" x2="0" y2="1"><stop stop-color="#80a59a"/><stop offset="1" stop-color="#18454a"/></linearGradient><linearGradient id="shade"><stop stop-color="#092f31"/><stop offset=".31" stop-color="#092f31" stop-opacity=".96"/><stop offset=".7" stop-color="#0d3435" stop-opacity="0"/></linearGradient><filter id="paper"><feTurbulence type="fractalNoise" baseFrequency=".62" numOctaves="3" stitchTiles="stitch"/></filter></defs><rect width="100%" height="100%" fill="url(#dawn)"/><circle cx="747" cy="83" r="207" fill="url(#sunlight)"/><circle cx="747" cy="83" r="48" fill="#fff1bd"/><g class="flock">'+birds+'</g>'+land+'<g class="mist" fill="#fff2cd" opacity=".24"><ellipse cx="786" cy="162" rx="155" ry="5"/><ellipse cx="840" cy="153" rx="115" ry="2"/></g><rect y="219" width="1000" height="100" fill="url(#lake)"/><g class="ripples">'+water+'</g>'+forest+'<rect width="100%" height="100%" fill="url(#shade)"/><rect width="100%" height="100%" opacity=".115" filter="url(#paper)"/></svg>'
+})()
+;(()=>{
+ const cover=document.createElement('div')
+ cover.className='mobileArt'
+ cover.setAttribute('aria-hidden','true')
+ cover.innerHTML=document.getElementById('landscape').innerHTML.replace(/id="(\w+)"/g,'id="mobile$1"').replace(/url\(#/g,'url(#mobile')
+ document.querySelector('#review .hero>div').prepend(cover)
 })()
 </script><script defer src="https://cdn.jsdelivr.net/npm/tesseract.js@7.0.0/dist/tesseract.min.js"></script><script type=module>
 const labels=['Legal name','Contact','EIN','Account holder','Last four','Bank reference']
@@ -387,7 +436,13 @@ function decision(r){
  if(r.action==='Close rejected')return ['Closed by reviewer','See the reviewer note and vendor reply below.']
  if(!cause)return [r.state,r.log.at(-1).detail]
  if(cause.reason==='Evidence is older than 90 days'&&r.evidence?.bank)return ['Bank letter is '+r.evidence.bank[2]+' days old','Ask for a letter issued within the last 90 days.']
- return [cause.reason,cause.action]
+ const advice={
+ 'Bank owner differs from the registered vendor':'Do not onboard this vendor. Ask for proof that the registered business owns the account.',
+ 'Registration is inactive':'Ask the vendor to resolve its registration before applying again.',
+ 'Legal name conflicts with the EIN record':'Ask the vendor to confirm its legal name and tax ID.'
+ }
+ if(cause.reason.startsWith('Existing approved tax ID'))return ['Tax ID already approved','Check the earlier approval before creating another vendor record.']
+ return [cause.reason,advice[cause.reason]||cause.action]
 }
 function latestCases(rows){
  const seen=new Set()
@@ -489,7 +544,7 @@ buttons[1].after(printBtn);actions(el,r)
 }
 $('form').onsubmit=async e=>{
 e.preventDefault();if(busy||loading)return
-if(!vendor&&$('output').children.length){choose('Clean match');$('form').scrollIntoView({block:'nearest'});$('presets').firstElementChild.focus({preventScroll:true});return}
+if(!vendor&&$('output').children.length){choose('Clean match');$('form').scrollIntoView({block:'start'});$('presets').firstElementChild.focus({preventScroll:true});return}
 busy=true;generation++;reset();warn('')
 const data=fields.map(f=>f.value.trim()),log=[]
 const lock=[...document.querySelectorAll('form input,form button,form select,nav button,#batch,#account,#all')]
@@ -523,7 +578,7 @@ finally{busy=false;lock.forEach(x=>x.disabled=false);if($('start'))$('start').te
 }
 function render(){
 insights();
-$('stats').innerHTML=['Total runs','Approved','Pending','Rejected'].map((s,i)=>'<div>'+s+'<b>'+history.filter(r=>!i||r.state===s).length+'</b></div>').join('')
+$('stats').innerHTML=['Total runs','Approved runs','Pending runs','Rejected runs'].map((s,i)=>'<div>'+s+'<b>'+history.filter(r=>!i||r.state===s).length+'</b></div>').join('')
 $('list').replaceChildren()
 visible=[]
 const cases=new Set()
@@ -532,7 +587,7 @@ if($('scope').selectedIndex&&cases.has(r.caseId||r.id))return
 cases.add(r.caseId||r.id)
 if(($('filter').selectedIndex&&$('filter').value!==r.state)||!(r.id+' '+(r.batch||'')+' '+(r.caseId||r.id)+' '+r.input['Legal name']).toLowerCase().includes($('query').value.toLowerCase()))return
 visible.push(r);const btn=document.createElement('button');btn.className='record'
-btn.innerHTML='<div>'+esc(r.input['Legal name']||'Unnamed vendor')+'<br><small>'+esc(r.action)+' · '+(r.previous?'↳ ':'')+r.id+'</small></div><small>'+new Date(r.time).toLocaleString()+'</small>'+badge(r.state)+'<span>View →</span>'
+btn.innerHTML='<div>'+esc(r.input['Legal name']||'Unnamed vendor')+'<small>'+esc(r.action)+' · '+r.id+'</small></div><div class=reason>'+esc(decision(r)[0])+'<small>'+new Date(r.time).toLocaleString(undefined,{day:'numeric',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit'})+'</small></div>'+badge(r.state)+'<span>Open →</span>'
 btn.onclick=()=>{
 show(r.id+' · '+r.state,'<p>'+new Date(r.time).toLocaleString()+' · '+r.policy+'</p><div class=note>'+Object.entries(r.input).map(([k,v])=>esc(k)+' — '+esc(v||'Missing')).join('<br>')+'</div><br>'+steps(r.log)+'<div id=old></div><button class=primary id=edit>Edit and recheck →</button>')
 output($('old'),r);$('edit').hidden=r.state==='Approved'||history.some(x=>x.previous===r.id);$('edit').onclick=()=>{$('modal').close();$('new').click();$('sample').value='Custom submission';fill(labels.map(l=>r.input[l]),r);if(r.docs.length){$('docs').open=true;$('docStatus').textContent='Reattach '+r.docs.map(d=>d.kind).join(' and ')+' evidence to recheck.'}}
@@ -549,7 +604,7 @@ $('history').hidden=!h;$('review').hidden=h
 for(const tab of ['new','runs','queue'])$(tab).classList.toggle('active',tab===id)
 $('history').classList.toggle('queue',q)
 $('history').querySelector('h1').textContent=q?'Action queue':'Run history'
-$('history').querySelector('.hero p').textContent=q?'Latest pending submission for each case. Open one to escalate or request a correction.':'Review decisions, supporting evidence and supplier responses.'
+$('history').querySelector('.hero p').textContent=q?'Open a pending case to request a correction, escalate it or close it.':'See the latest status of each case and every decision behind it.'
 if(h){
  if(!keep){$('query').value='';$('filter').selectedIndex=q?2:0;$('scope').selectedIndex=q?1:0}
  render();sync()
@@ -633,12 +688,11 @@ function insights(){
  const flagged=latest.filter(r=>r.state==='Pending')
  const corrected=latest.filter(r=>r.previous&&r.state==='Approved')
  const oldest=flagged.at(-1)
- const counts={}
- for(const r of flagged)for(const i of r.log.flatMap(l=>l.items)){
- const name=i.reason.split(' · ')[0];counts[name]=(counts[name]||0)+1
- }
- const top=Object.entries(counts).sort((a,b)=>b[1]-a[1])[0]
- $('insights').innerHTML='<div class="row between">'+[['Cases',latest.length],['Awaiting action',flagged.length],['Escalated',flagged.filter(r=>r.action==='Escalate').length],['Approved after recheck',corrected.length]].map(([label,v])=>'<div><small>'+label+'</small><b>'+v+'</b></div>').join('')+'</div><hr><p>'+(oldest?'Oldest pending update · '+esc(oldest.input['Legal name'])+' · '+new Date(oldest.time).toLocaleString():'No cases waiting for review.')+(top?' &nbsp; / &nbsp; Most common issue · '+esc(top[0])+' ('+top[1]+')':'')+'</p><small>Latest status per case above. Run totals below include older revisions. Both use the last 100 events.</small>'
+  const title=oldest?'Waiting longest':'Queue clear'
+ const detail=oldest?esc(oldest.input['Legal name']||'Unnamed vendor')+' · '+esc(decision(oldest)[0]):latest.length?'No cases need attention.':'Run a review to start tracking cases.'
+ $('insights').innerHTML='<div class=caseMetrics>'+[['Pending cases',flagged.length],['Escalated',flagged.filter(r=>r.action==='Escalate').length],['Approved after recheck',corrected.length],['Total cases',latest.length]].map(([label,v])=>'<div><small>'+label+'</small><b>'+v+'</b></div>').join('')+'</div><div class=waiting><b>'+title+'</b> '+detail+'</div>'
+ $('stats').setAttribute('aria-label','Counts across the last 100 review events')
+
 }
 function actions(el,r){
  const area=document.createElement('div')
