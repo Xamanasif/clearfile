@@ -55,7 +55,7 @@ fieldset{margin-top:18px}legend{margin-top:0} @media(min-width:761px) and (max-h
 </style><header><div><div class=brand><svg width="36" height="36" viewBox="0 0 36 36"><path fill="currentColor" d="M2 19 13 3h20l-6 8H16l-6 8 5 6h13l-6 8H12Z M15 20l5-6h13l-5 6Z"/></svg>Clearfile</div><nav><button id=new class=active><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M4 4h16v16H4z M8 12h8 M12 8v8"/></svg>New review</button><button id=runs><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M3 12a9 9 0 1 0 3-6.7L3 8m0-5v5h5 M12 7v5l4 2"/></svg>Run history</button><button id=queue><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M3 13l3-8h12l3 8v6H3z M3 13h5l2 3h4l2-3h5"/></svg>Queue</button></nav><div class=right><span class=env>Demo</span><button id=account><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M4 7h16M4 17h16 M9 4v6 M15 14v6"/></svg>Workspace</button></div></div></header><main><div role=status id=alert></div><section id=review><div class="hero row between"><div><h1>Vendor onboarding<span>.</span></h1><p>Verify a US supplier’s identity, bank details and supporting documents.</p></div><div class=row><button id=rules><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M12 3l8 3v5q0 6-8 10-8-4-8-10V6z M8.5 11l2.4 2.4 4.7-5"/></svg>Policy & records</button><button id=batch><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M3 14v6h18v-6 M12 15V3 M7 8l5-5 5 5"/></svg>Import batch</button></div></div>
 <div class=layout><article><form id=form novalidate><div class="row between"><h2><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M4 21V4h11v17M15 9h5v12M8 8h3M8 12h3M8 16h3M2 21h20"/></svg>Vendor details</h2><button type=button id=clear class=link>Clear form</button></div>
 <div id=trace></div><div class=samples><span>Sample scenario</span><select aria-label="Example submission" id=sample></select></div>
-<details id=docs><summary><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M3 14v6h18v-6 M12 15V3 M7 8l5-5 5 5"/></svg>Attach evidence <small>PDF · JPG · PNG · TXT</small></summary><p>Use fictional documents only. Documents and review data stay in this browser.</p><div class=grid><label>Tax registration<input type=file id=Tax accept=".pdf,.jpg,.jpeg,.png,.txt"></label><label>Bank confirmation<input type=file id=Bank accept=".pdf,.jpg,.jpeg,.png,.txt"></label></div>
+<details id=docs><summary><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M3 14v6h18v-6 M12 15V3 M7 8l5-5 5 5"/></svg>Attach evidence <small>PDF · JPG · PNG · TXT</small></summary><p>Use fictional documents only. Extracted text goes to the review server. Original files stay on this device.</p><div class=grid><label>Tax registration<input type=file id=Tax accept=".pdf,.jpg,.jpeg,.png,.txt"></label><label>Bank confirmation<input type=file id=Bank accept=".pdf,.jpg,.jpeg,.png,.txt"></label></div>
 <div id=docStatus role=status></div><div id=readout></div><div class=row id=examples><button type=button id=demo>Load sample PDFs</button><button type=button id=ocr>Try scanned letter</button><a download href="data:application/pdf;base64,JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3VyY2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAovQmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEgL1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9udCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9TdWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMgOCAwIFIgL01lZGlhQm94IFsgMCAwIDU0MCAzMDAgXSAvUGFyZW50IDcgMCBSIC9SZXNvdXJjZXMgPDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1hZ2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2JqCjUgMCBvYmoKPDwKL1BhZ2VNb2RlIC9Vc2VOb25lIC9QYWdlcyA3IDAgUiAvVHlwZSAvQ2F0YWxvZwo+PgplbmRvYmoKNiAwIG9iago8PAovQXV0aG9yIChhbm9ueW1vdXMpIC9DcmVhdGlvbkRhdGUgKEQ6MjAyNjEyMzAyMDMzMzMrMDAnMDAnKSAvQ3JlYXRvciAoYW5vbnltb3VzKSAvS2V5d29yZHMgKCkgL01vZERhdGUgKEQ6MjAyNjEyMzAyMDMzMzMrMDAnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExhYiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAodW5zcGVjaWZpZWQpIC9UaXRsZSAoRmljdGlvbmFsIHN1cHBsaWVyIGV2aWRlbmNlKSAvVHJhcHBlZCAvRmFsc2UKPj4KZW5kb2JqCjcgMCBvYmoKPDwKL0NvdW50IDEgL0tpZHMgWyA0IDAgUiBdIC9UeXBlIC9QYWdlcwo+PgplbmRvYmoKOCAwIG9iago8PAovRmlsdGVyIFsgL0FTQ0lJODVEZWNvZGUgL0ZsYXRlRGVjb2RlIF0gL0xlbmd0aCAzMzYKPj4Kc3RyZWFtCkdhcm88OkpcaG0mQjQsOidecXRHL2olTzZRJzRhQjtkRVQwUmgxWD89ZGloIlYtcTBcR00sPDcidURaLW0oVzRAUjM+KypqUTooYTREQmFhIVxzPE8nU2xgbStqdXNEO1s9YCVJR20lYWNITVhZJykqUHFLP19LRDJSbSohQEYybihfQ1dQO2A0alxMY1kpYDg2SiZgcHE4ISxpRWp0Ti9JRyROZmNzLF9dZDMsIlY5WE9IPSZQNVsiJmgsKHI8MlJfZTFqTnFNR2tsNyJjTGI1SnJSVk5PL00/T0JnXTlLXFBiXiorR3Q1W3JQWUQsQ1YqRjIwXVc+XlldQTtMaiNTWj9eZjNNczo+TVRBQW1jazFvXHEhIk0sWWYrOWFqUmA6Q0IhcTArb2wtLUVPTmVIPkpBKiw+PTFuMlNZWFRRO1k+JGwiN0hKX0h1N2F+PmVuZHN0cmVhbQplbmRvYmoKeHJlZgowIDkKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDYxIDAwMDAwIG4gCjAwMDAwMDAxMDIgMDAwMDAgbiAKMDAwMDAwMDIwOSAwMDAwMCBuIAowMDAwMDAwMzIxIDAwMDAwIG4gCjAwMDAwMDA1MTQgMDAwMDAgbiAKMDAwMDAwMDU4MiAwMDAwMCBuIAowMDAwMDAwODYyIDAwMDAwIG4gCjAwMDAwMDA5MjEgMDAwMDAgbiAKdHJhaWxlcgo8PAovSUQgCls8N2M5ZmNjYjUzOWQxNDk1YmE5NzczZWU2MzcxYTM5ODg+PDdjOWZjY2I1MzlkMTQ5NWJhOTc3M2VlNjM3MWEzOTg4Pl0KJSBSZXBvcnRMYWIgZ2VuZXJhdGVkIFBERiBkb2N1bWVudCAtLSBkaWdlc3QgKG9wZW5zb3VyY2UpCgovSW5mbyA2IDAgUgovUm9vdCA1IDAgUgovU2l6ZSA5Cj4+CnN0YXJ0eHJlZgoxMzQ3CiUlRU9GCg==">Tax PDF</a><a download href="data:application/pdf;base64,JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3VyY2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAovQmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEgL1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9udCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9TdWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMgOCAwIFIgL01lZGlhQm94IFsgMCAwIDU0MCAzMDAgXSAvUGFyZW50IDcgMCBSIC9SZXNvdXJjZXMgPDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1hZ2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2JqCjUgMCBvYmoKPDwKL1BhZ2VNb2RlIC9Vc2VOb25lIC9QYWdlcyA3IDAgUiAvVHlwZSAvQ2F0YWxvZwo+PgplbmRvYmoKNiAwIG9iago8PAovQXV0aG9yIChhbm9ueW1vdXMpIC9DcmVhdGlvbkRhdGUgKEQ6MjAyNjEyMzAyMDMzMzMrMDAnMDAnKSAvQ3JlYXRvciAoYW5vbnltb3VzKSAvS2V5d29yZHMgKCkgL01vZERhdGUgKEQ6MjAyNjEyMzAyMDMzMzMrMDAnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExhYiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAodW5zcGVjaWZpZWQpIC9UaXRsZSAoRmljdGlvbmFsIHN1cHBsaWVyIGV2aWRlbmNlKSAvVHJhcHBlZCAvRmFsc2UKPj4KZW5kb2JqCjcgMCBvYmoKPDwKL0NvdW50IDEgL0tpZHMgWyA0IDAgUiBdIC9UeXBlIC9QYWdlcwo+PgplbmRvYmoKOCAwIG9iago8PAovRmlsdGVyIFsgL0FTQ0lJODVEZWNvZGUgL0ZsYXRlRGVjb2RlIF0gL0xlbmd0aCAzMzUKPj4Kc3RyZWFtCkdhcm88NXU1P18mO0JUTyglOChIUUNWYStiLGx0bDYuWFcmLUI2J0NEUkNabVpiWlRiPVlXM3BSRVFYb2h0dThAI2Y3PlBma3VAN0A5YUEiVGZRIWlgX1s7WSQ6Nkk5YVEyKmkjMCtjUSkzXDFcMk0nRUI3WS5uXnMqPXMnbVola0AwS0RHUzQuWXBkIyM+Qk8oMD1YSzJKPD9Fb2xmKlZxblpOKV1nSWQ+JWNRTTY4O0J1J1AvP0hQLFVNTjZDImorJlpjQ2hpblk1Q1olZ1VSNUM1W0RCUmlTO3BUMS9aJGA5W2Y5ZyRSL3IjQTkmMGlyQVpxbyhuWD5bKzImKDFNIlt1PU86dUFoanNbPlVRQC5zKmRxQ2o9Tm88aS5UOzFIcVkyPVchK1hWTFs2ZTAkUUEpRFRXLWtdX2paVFZBNStncFpwXT4xOUNuOn4+ZW5kc3RyZWFtCmVuZG9iagp4cmVmCjAgOQowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwNjEgMDAwMDAgbiAKMDAwMDAwMDEwMiAwMDAwMCBuIAowMDAwMDAwMjA5IDAwMDAwIG4gCjAwMDAwMDAzMjEgMDAwMDAgbiAKMDAwMDAwMDUxNCAwMDAwMCBuIAowMDAwMDAwNTgyIDAwMDAwIG4gCjAwMDAwMDA4NjIgMDAwMDAgbiAKMDAwMDAwMDkyMSAwMDAwMCBuIAp0cmFpbGVyCjw8Ci9JRCAKWzw2YmRlOTlkY2Y3M2Y1OTRhMTJlZTgyMGMxNGFlYjY1ZT48NmJkZTk5ZGNmNzNmNTk0YTEyZWU4MjBjMTRhZWI2NWU+XQolIFJlcG9ydExhYiBnZW5lcmF0ZWQgUERGIGRvY3VtZW50IC0tIGRpZ2VzdCAob3BlbnNvdXJjZSkKCi9JbmZvIDYgMCBSCi9Sb290IDUgMCBSCi9TaXplIDkKPj4Kc3RhcnR4cmVmCjEzNDYKJSVFT0YK">Bank PDF</a></div></details>
 <fieldset><legend><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M5 3h9l5 5v13H5zM14 3v6h5 M9 13h6M9 17h4"/></svg>Business identity</legend><label>Registered legal name<input maxlength=100 placeholder="Business name"></label><div class=grid style="margin-top:16px"><label>Contact email<input type=email maxlength=130 placeholder="ap@company.example"></label><label>US tax ID (EIN)<input maxlength=15 placeholder="XX-XXXXXXX"></label></div></fieldset>
 <fieldset><legend><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M2 9l10-6 10 6H2z M6 12v6M12 12v6M18 12v6M3 21h18"/></svg>Bank confirmation</legend><label>Account holder<input maxlength=100 placeholder="Name on bank letter"></label><div class=grid style="margin-top:16px"><label>Last four digits<input inputmode=numeric maxlength=4 placeholder=0000></label><label>Evidence reference<input maxlength=24 placeholder=BK-000></label></div></fieldset>
@@ -63,7 +63,7 @@ fieldset{margin-top:18px}legend{margin-top:0} @media(min-width:761px) and (max-h
 <div><article id=live><div class="row between"><h2><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M3 8V3h5M16 3h5v5M3 16v5h5M16 21h5v-5M2 12h20"/></svg>Live verification</h2><span class=badge id=status>Ready</span></div><div id=visual aria-hidden=true><canvas id=art></canvas><span id=stageLabel>STANDBY</span><span id=counter>00 / 05</span></div><div class=track id=track aria-hidden=true></div><div id=steps aria-live=polite></div><div id=output></div></article>
 <article id=overview></article><article hidden><b>How decisions work</b><p>Matching records pass. Missing or stale evidence goes to review. An inactive entity or a confirmed ownership conflict blocks the submission.</p></article></div></div></section>
 <section hidden id=history><div class="hero row between"><div><h1>Run history</h1><p>Open a review to inspect its evidence, decision and vendor response.</p></div><div class=row><button id=export>Export filtered CSV</button><button id=refresh>Refresh</button></div></div><article id=insights></article><div id=stats class=stats></div><article><div class="row between" style="margin-bottom:15px"><input id=query placeholder="Find vendor, run or batch" aria-label=Search><select id=scope aria-label="Review scope"><option>All runs</option><option>Latest per case</option></select><select id=filter aria-label="Decision filter"><option>All decisions</option><option>Approved</option><option>Pending</option><option>Rejected</option></select></div><p id=count></p><div id=list></div></article></section>
-<footer>Demo environment · Fictional US tax and bank records · Use test data only. Browser history · Last 100 events · Portal demo on this browser. No payments or emails are sent.</footer>
+<footer>Demo environment · Fictional US tax and bank records · Use test data only. Server history · Latest 100 review events. No payments or emails are sent.</footer>
 <dialog id=modal><div class="row between"><h2 id=heading></h2><button id=close>Close</button></div><div id=body></div></dialog></main>
 <script>(()=>{
 const canvas=document.querySelector('#art'),ctx=canvas.getContext('2d'),reduce=matchMedia('(prefers-reduced-motion: reduce)')
@@ -298,121 +298,12 @@ let history=[],busy=false,sourceRun=null,visible=[],files={},loading=false
 const vendor=location.hash.startsWith('#vendor=')?location.hash.slice(8):''
 let key=vendor||localStorage.getItem('review.key')||crypto.randomUUID().replaceAll('-','')
 if(!vendor)localStorage.setItem('review.key',key)
-
-
-const token=()=>crypto.randomUUID().replaceAll('-','')
-const now=()=>new Date().toISOString()
-const digest=async value=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(value))),x=>x.toString(16).padStart(2,'0')).join('')
-const reply=(data,status=200)=>Response.json(data,{status,headers:{'Cache-Control':'no-store'}})
-function requireThat(v,m='Invalid submission'){if(!v)throw Error(m)}
-function validateDocs(ds=[]){
- requireThat(Array.isArray(ds)&&ds.length<=2)
- return ds.map(d=>{
- requireThat(['Tax','Bank'].includes(d.kind)&&typeof d.raw==='string'&&d.raw.length<=6000&&Number.isFinite(d.score)&&d.score>=0&&d.score<=100)
- const fields=extract(d.raw)
- return {kind:d.kind,fields,method:d.ocr?'OCR':'Text',score:d.score}
- })
-}
-async function reviewRequest(req,db){
- const path=new URL(req.url).pathname
- if(req.method!=='POST'||!req.headers.get('content-type')?.startsWith('application/json'))return reply({error:'JSON POST required'},405)
- try{
- requireThat(Number(req.headers.get('content-length'))<128000,'Request too large')
- const raw=await req.text()
- requireThat(raw.length<48000,'Request too large')
- const data=JSON.parse(raw)
- const sql=(q,...args)=>db.prepare(q).bind(...args)
- const auth=req.headers.get('X-Review-Key')||''
- requireThat(/^[a-f0-9]{32}$/.test(auth),'Reviewer or portal key required')
- let owner=await digest(auth),prior=null
- const portal=path.startsWith('/api/vendor')
- if(portal){
- const rec=await sql('SELECT * FROM events WHERE publicKey=? AND NOT EXISTS(SELECT 1 FROM events child WHERE child.parent=events.id)',owner).first()
- requireThat(rec&&Date.now()-Date.parse(rec.created)<7*86400000,'Open the current link in the same browser profile as the original demo.')
- prior=JSON.parse(rec.body);owner=rec.owner
- if(path==='/api/vendor')return reply({message:prior.log.at(-1).message,input:prior.input,state:prior.state,docs:prior.docs.map(d=>d.kind),id:prior.id})
- requireThat(prior.state==='Pending','This application is closed.')
- }else if(path==='/api/history'){
- const rows=await sql('SELECT body FROM events WHERE owner=? ORDER BY seq DESC LIMIT 100',owner).all()
- return reply(rows.results.map(row=>JSON.parse(row.body)))
- }else if(data.previous){
- const rec=await sql('SELECT body FROM events WHERE id=? AND owner=?',data.previous,owner).first()
- requireThat(rec,'Review unavailable')
- prior=JSON.parse(rec.body)
- requireThat(prior.state!=='Approved','Approved records are locked.')
- }
- let r
- if(path==='/api/action'){
- requireThat(prior?.state==='Pending'&&['Escalate','Request correction','Close rejected'].includes(data.action))
- requireThat(typeof data.note==='string'&&data.note.trim().length>=5&&data.note.length<=400,'Enter a review note of 5–400 characters.')
- r={...prior,action:data.action,note:data.note.trim(),changes:[],batch:null}
- if(data.action==='Close rejected'){
- r.state='Rejected'
- r.log[4]={state:r.state,detail:'Closed by reviewer. See internal review note.',at:now(),items:[],message:prior.log[4].message.replace('is pending','is rejected').replace('We need additional information to continue.','This review is closed. Please reapply after correcting the following.')}
- }
- }else{
- requireThat(['/api/run','/api/vendor/run'].includes(path))
- requireThat(Array.isArray(data.values)&&data.values.length===6&&data.values.every(x=>typeof x==='string'))
- const values=readBatch(JSON.stringify([Object.fromEntries(columns.map((k,i)=>[k,data.values[i]]))]))[0]
- if(prior?.log[1].state==='Passed')requireThat(prior.input.EIN===values[2],'This case has a verified EIN. Submit a different business separately.')
- const docs=validateDocs(data.docs)
- if(prior)requireThat(prior.docs.every(d=>docs.some(n=>d.kind===n.kind)),'Reattach each document type supplied in the previous review.')
- const input=Object.fromEntries(labels.map((k,i)=>[k,values[i]]))
- const ein=values[2],ref=values[5].toUpperCase(),account=accounts[ref]||''
- const matches=(await sql('SELECT id,ein,account FROM approvals WHERE owner=? AND (ein=? OR account=?)',owner,ein,account).all()).results
- const log=Array.from(processVendor(values,docs,matches),item=>({...item,at:now()}))
- r={input,docs,log,policy:'US-demo-v3',state:log.at(-1).state,batch:/^B-[a-f0-9]{6}$/.test(data.batch)?data.batch:null,action:portal?'Vendor correction':prior?'Recheck':'New review',evidence:{tax:Object.hasOwn(tax,ein)?tax[ein]:null,bank:bank[ref]||null,maxAgeDays:90},changes:prior?labels.filter(k=>input[k]!==prior.input[k]).map(field=>({field,before:prior.input[field],after:input[field]})):[]}
- }
- r.id='CF-'+token().slice(0,12).toUpperCase();r.caseId=prior?.caseId||r.id;r.previous=prior?.id||null;r.time=now()
- r.portal=r.state==='Approved'?null:token()
- const commands=[sql('INSERT INTO events (owner,id,root,parent,publicKey,created,body) VALUES(?,?,?,?,?,?,?)',owner,r.id,r.caseId,r.previous,r.portal?await digest(r.portal):null,r.time,JSON.stringify(r))]
- if(r.state==='Approved')commands.push(sql('INSERT INTO approvals (owner,ein,account,id) VALUES(?,?,?,?)',owner,r.input.EIN,accounts[r.input['Bank reference'].toUpperCase()],r.id))
- await db.batch(commands)
- return reply(portal?{state:r.state,message:r.log.at(-1).message,portal:r.portal}:r)
- }catch(e){
- const m=String(e.message)
- if(/unique constraint/i.test(m))return reply({error:'Case updated or approval already registered. Refresh history and recheck.'},409)
- if(/D1|SQLITE|select |insert /i.test(m))return reply({error:'Storage unavailable. No decision confirmed.'},503)
- return reply({error:m.slice(0,180)},400)
- }
-}
-const localReviews=()=>{
- const storeName='clearfile.cases.3'
- const read=()=>JSON.parse(localStorage.getItem(storeName)||'{"events":[],"approvals":[]}')
- return {
- prepare(q){return {bind(...args){
- return {args,first(){
- const {events}=read()
- if(q.includes('publicKey'))return events.find(e=>e.publicKey===args[0]&&!events.some(c=>c.parent===e.id))
- return events.find(e=>e.id===args[0]&&e.owner===args[1])
- },all(){
- const data=read()
- return {results:q.includes('FROM approvals')?data.approvals.filter(a=>a.owner===args[0]&&(a.ein===args[1]||a.account===args[2])):data.events.filter(e=>e.owner===args[0]).slice(0,100)}
- }}
- }}},
- batch(commands){
- const db=read()
- const [owner,id,root,parent,publicKey,created,body]=commands[0].args
- if(parent&&db.events.some(e=>e.parent===parent))throw Error('UNIQUE constraint')
- db.events.unshift({owner,id,root,parent,publicKey,created,body})
- if(commands[1]){
- const [,ein,account]=commands[1].args
- if(db.approvals.some(a=>a.owner===owner&&(a.ein===ein||a.account===account)))throw Error('UNIQUE constraint')
- db.approvals.push({owner,ein,account,id})
- }
- localStorage.setItem(storeName,JSON.stringify(db))
- }
- }
-}
 async function api(path,data={}){
- const run=async()=>{
- const req=new Request('https://clearfile.invalid/api/'+path,{method:'POST',headers:{'Content-Type':'application/json','X-Review-Key':key},body:JSON.stringify(data)})
- const res=await reviewRequest(req,localReviews())
- const body=await res.json()
- if(!res.ok)throw Error(body.error)
+ const result=await fetch('https://clearfile-review-za27.zaman-3057.chatgpt.site/api/'+path,{method:'POST',credentials:'omit',referrerPolicy:'no-referrer',headers:{'Content-Type':'text/plain'},body:JSON.stringify({workspace:key,payload:data})})
+ if(!result.headers.get('content-type')?.includes('json'))throw Error('Review service unavailable. Retry shortly.')
+ const body=await result.json()
+ if(!result.ok)throw Error(body.error||'Request failed')
  return body
- }
- return navigator.locks? navigator.locks.request('clearfile.review',run):run()
 }
 function warn(e){$('alert').textContent=e?.message||e||''}
 async function sync(){try{history=await api('history');overview();render();warn('')}catch(e){warn(e)}}
@@ -474,7 +365,7 @@ for(let i=0;i<3;i++){
  await new Promise(resolve=>setTimeout(resolve,400))
  log.push({...generator.next().value,at:new Date().toISOString()})
 }
-progress(3);$('steps').innerHTML=steps(log.slice(0,3),true);$('status').textContent='Checking history'
+progress(3);$('steps').innerHTML=steps(log.slice(0,3),true);$('status').textContent='Checking server'
 const r=await api('run',{values:data,docs,previous:sourceRun?.id})
 log.splice(0,log.length,...r.log)
 progress(4);$('steps').innerHTML=steps(log.slice(0,4),true);await new Promise(resolve=>setTimeout(resolve,300))
@@ -609,11 +500,11 @@ function actions(el,r){
  el.append(area)
  if(!r.portal||outdated)return
  const url=location.origin+location.pathname+'#vendor='+r.portal
- area.insertAdjacentHTML('beforeend','<hr><b>Vendor portal</b><p>Same-browser demo. Open the portal in another tab of this browser to submit corrections. The link expires after seven days or the next update.</p><div class=row><a target="_blank" rel="noopener noreferrer" href="'+url+'">Preview portal ↗</a><button>Copy link</button><a>Draft email ↗</a></div>')
+ area.insertAdjacentHTML('beforeend','<hr><b>Vendor portal</b><p>Anyone with this link can view this submission and correct it while pending. Valid for seven days or until the next update. Share only with the intended recipient.</p><div class=row><a target="_blank" rel="noopener noreferrer" href="'+url+'">Preview portal ↗</a><button>Copy link</button><a>Draft email ↗</a></div>')
  const button=area.querySelector('button')
  button.onclick=async()=>{try{await navigator.clipboard.writeText(url);button.textContent='Copied'}catch{prompt('Copy the vendor link',url)}}
  const to=r.log[0].items.some(i=>i.reason.includes('reply'))?'':r.input.Contact
- area.querySelectorAll('a')[1].href='mailto:'+encodeURIComponent(to)+'?subject='+encodeURIComponent('Supplier review '+r.id)+'&body='+encodeURIComponent(r.log.at(-1).message)
+ area.querySelectorAll('a')[1].href='mailto:'+encodeURIComponent(to)+'?subject='+encodeURIComponent('Supplier review '+r.id)+'&body='+encodeURIComponent(r.log.at(-1).message+'\n\nReview your application here\n'+url)
  if(r.state!=='Pending')return
  area.insertAdjacentHTML('beforeend','<hr><b>Reviewer action</b><select aria-label="Reviewer action"><option>Request correction</option><option>Escalate</option><option>Close rejected</option></select><textarea maxlength=400 placeholder="Internal note · required" aria-label="Review note"></textarea><button class=primary>Save review event</button><p role=alert></p>')
  const saveBtn=area.querySelector('.primary')
@@ -663,7 +554,7 @@ async function samples(paths){
 $('demo').onclick=()=>samples([['Tax','tax.pdf'],['Bank','bank.pdf']])
 $('ocr').onclick=()=>samples([['Bank','letter.png']])
 $('account').onclick=()=>{
- show('Reviewer workspace','<p>This public demo stores each workspace in the current browser. Save the key before switching. It only restores reviews in this browser profile. Clearing browser storage removes this demo history.</p><label>Access key<input type=password id=access autocomplete=off></label><div class=row><button id=reveal>Show key</button><button id=restore>Open workspace</button><button id=fresh>Start separate workspace</button></div><p id=accountError></p>')
+ show('Reviewer workspace','<p>This browser holds the access key to a private demo workspace. Save the key privately to reopen its database on another device. Anyone with the key can read and update the workspace. Keep it off screen when recording.</p><label>Access key<input type=password id=access autocomplete=off></label><div class=row><button id=reveal>Show key</button><button id=restore>Open workspace</button><button id=fresh>Start separate workspace</button></div><p id=accountError></p>')
  $('access').value=key
  $('reveal').onclick=()=>{$('access').type=$('access').type==='password'?'text':'password'}
  $('restore').onclick=()=>{const k=$('access').value.trim();if(!/^[a-f0-9]{32}$/.test(k)){$('accountError').textContent='Use a 32-character workspace key.';return}localStorage.setItem('review.key',k);location.reload()}
