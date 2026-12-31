@@ -1,5 +1,5 @@
 <!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Clearfile | Vendor onboarding</title>
-<meta name="theme-color" content="#0a0a0b"><style>:root{color-scheme:dark;--bg:#090a0b;--card:#141517;--line:#2d2e31;--fg:#f5f6f6;--muted:#a4a6ac;--acid:#c8fa50;--dim:#1b1c1f;--mono:ui-monospace,"SFMono-Regular",Consolas,monospace}
+<meta name="theme-color" content="#03060d"><style>:root{color-scheme:dark;--bg:#090a0b;--card:#141517;--line:#ffffff1c;--fg:#f5f6f6;--muted:#a1aec4;--acid:#93bfff;--dim:#141e30;--mono:ui-monospace,"SFMono-Regular",Consolas,monospace}
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 23% -30%,#21251b,transparent 48%),var(--bg);min-height:100vh;color:var(--fg);font:14px/1.48 'Inter','Geist','Segoe UI',Arial,sans-serif;-webkit-font-smoothing:antialiased}
 [hidden],:empty#alert,:empty#output,:empty#docStatus{display:none!important}button,select,input,textarea{color:inherit;font:inherit}button,select,summary{cursor:pointer}
 button,input,select,textarea{background:var(--dim);border:1px solid #343539;border-radius:10px;padding:11px 14px;transition:background .18s,border-color .2s,transform .18s,box-shadow .18s}
@@ -12,7 +12,7 @@ header{background:#0c0d0ef2;border-bottom:1px solid #242629}header>div,main{widt
 header>div{height:74px;justify-content:space-between}.brand{font-size:24px;font-weight:680;letter-spacing:-1.1px;gap:7px}.brand svg{color:var(--acid)}
 nav{gap:5px}nav button,#account{background:none;color:var(--muted);border-color:transparent}nav button.active{background:#232527;color:white;border-color:#303135}nav .active svg{color:var(--acid)}nav button:hover,#account:hover{background:#191b1e;color:white}.right{gap:18px}
 .env,#stageLabel,#counter,legend,.eyebrow,.samples span{font:600 10.5px/1.4 var(--mono);text-transform:uppercase;letter-spacing:1.3px}
-.env{color:#c9d1bf;display:flex;align-items:center;gap:8px}.env:before,.badge:before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}.env:before{background:var(--acid);box-shadow:0 0 10px #bafb50a6}
+.env{color:#c9d1bf;display:flex;align-items:center;gap:8px}.env:before,.badge:before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}.env:before{background:var(--acid);box-shadow:0 0 10px #75adffa6}
 #account{border-color:var(--line);color:#e3e3e4}.row{flex-wrap:wrap}.between,.samples,.totals{justify-content:space-between}
 .hero{margin:34px 0 26px;gap:18px}h1,h2,h3,p{margin:0}h1{font-size:clamp(32px,3.8vw,51px);font-weight:560;line-height:1.14;letter-spacing:-.056em}h1 span{color:var(--acid)}
 h2{font-size:18px;letter-spacing:-.55px;font-weight:590}h2 svg{width:20px;height:20px;color:var(--acid)}h3{margin:18px 0 6px}
@@ -25,100 +25,192 @@ article+article{margin-top:18px}.layout>article{padding:26px 28px}
 .link{background:none;border:none;padding:4px 0;color:#bbbcc0;font-size:12px}.link:hover{color:var(--acid);background:none}
 .samples{margin:21px 0 12px;background:#1e2022;padding:9px 12px 9px 16px;border-radius:11px;border:1px solid #303235}
 .samples span{color:#babdc1}.samples select{width:57%;padding:8px 12px;margin:0;background:#111214}
-details{border:1px dashed #444649;border-radius:11px;padding:0 15px}summary{font-weight:550;font-size:13px;padding:14px 0}summary:after{content:'+';font-size:18px;line-height:1;color:#ccd0cb}details[open] summary:after{content:'−'}summary small{margin-left:auto;font:10px var(--mono);letter-spacing:.45px}details[open]{padding-bottom:16px;border-color:#728b3c}
+details{border:1px dashed #444649;border-radius:11px;padding:0 15px}summary{font-weight:550;font-size:13px;padding:14px 0}summary:after{content:'+';font-size:18px;line-height:1;color:#ccd0cb}details[open] summary:after{content:'−'}summary small{margin-left:auto;font:10px var(--mono);letter-spacing:.45px}details[open]{padding-bottom:16px;border-color:#467dc8}
 #examples{margin-top:12px;font-size:12px}#examples button{font-size:12px}#docs input{font-size:11px;padding:7px}#docs label{margin-top:8px}
 fieldset{padding:0;margin:0;border:0;min-width:0}legend{margin:24px 0 13px;padding:0;color:#c0c3c6}legend svg{color:#92959b;width:15px;height:15px}
 .grid{display:grid;grid-template-columns:1.15fr 1fr;gap:14px}label{display:block;min-width:0;font-size:12.5px;font-weight:500;color:#ced0d3}
 input,textarea,select{display:block;width:100%;margin-top:7px;background:#0f1012;border-color:#303237;color:#f4f4f5;font-weight:400;font-size:14px;line-height:1.45}
-input:hover{border-color:#515256}input:focus,textarea:focus,select:focus{outline:none;border-color:#abd94a;box-shadow:0 0 0 3px #c8fa5014}
-input::placeholder,textarea::placeholder{color:#828489}textarea{min-height:88px;margin:14px 0;resize:vertical}.primary{width:100%;margin-top:23px;padding:15px;font-size:15px;font-weight:650;color:#141a0c;background:var(--acid);border:none;box-shadow:0 3px 22px #c8fa500d}.primary:hover{background:#d8ff7c;box-shadow:0 4px 26px #befa5026;transform:translateY(-1px)}
+input:hover{border-color:#515256}input:focus,textarea:focus,select:focus{outline:none;border-color:#549fff;box-shadow:0 0 0 3px #93bfff14}
+input::placeholder,textarea::placeholder{color:#828489}textarea{min-height:88px;margin:14px 0;resize:vertical}.primary{width:100%;margin-top:23px;padding:15px;font-size:15px;font-weight:650;color:#141a0c;background:var(--acid);border:none;box-shadow:0 3px 22px #93bfff0d}.primary:hover{background:#d8ff7c;box-shadow:0 4px 26px #befa5026;transform:translateY(-1px)}
 #visual{height:157px;position:relative;overflow:hidden;margin:15px -24px 0;background:radial-gradient(#ffffff0b .75px,transparent 1px) 0 0/14px 14px;mask-image:linear-gradient(transparent,#000 15%,#000 95%,transparent)}#art{display:block;width:100%;height:100%}
 #stageLabel,#counter{position:absolute;bottom:13px;color:#acb195;font-size:10px;letter-spacing:1.1px}#stageLabel{left:25px}#counter{right:25px}
 .track,.bar{display:flex;gap:4px}.track{margin:8px 0 22px}.track i,.bar{flex:1;height:3px;border-radius:9px;background:#313337;overflow:hidden}.track i:after{content:'';display:block;width:100%;height:100%;background:var(--acid);transform:translateX(-100%);transition:transform .4s}.track i.done:after{transform:none}
 .step{align-items:start;gap:14px;position:relative;padding-bottom:19px;overflow-wrap:anywhere}.step:last-child{padding:0}.step p{font-size:12.5px;margin:3px 0 0}.step b{font-weight:540;letter-spacing:-.1px}.step:not(:last-child):before{position:absolute;content:'';left:15px;top:32px;bottom:0;width:1px;background:#36383a}
 .num,.badge{color:#bfc1c6;background:#242629;border:1px solid #37393d}.num{width:31px;height:31px;border-radius:50%;display:grid;place-items:center;font:12px var(--mono);flex:none}.badge{font-size:11px;border-radius:30px;display:inline-flex;align-items:center;gap:7px;font-weight:550;padding:4px 10px}
-.Approved,.Passed{color:#82e8b6;background:#142f25;border-color:#24503c}.Rejected{color:#ff908b;background:#391f21;border-color:#602a2a}.Pending{background:#362c19;color:#ffcd74;border-color:#504024}.Running{color:var(--acid);background:#253019;border-color:#627c36;animation:pulse 1.2s infinite alternate}@keyframes pulse{to{box-shadow:0 0 15px #b4f83436}}
+.Approved,.Passed{color:#82e8b6;background:#142f25;border-color:#24503c}.Rejected{color:#ff908b;background:#391f21;border-color:#602a2a}.Pending{background:#362c19;color:#ffcd74;border-color:#504024}.Running{color:var(--acid);background:#132853;border-color:#3464ab;animation:pulse 1.2s infinite alternate}@keyframes pulse{to{box-shadow:0 0 15px #77afff36}}
 #overview{padding:20px 25px}#overview h2{font-size:16px}#all{font-size:12px;border:none;background:none;padding:4px;color:var(--acid)}
 .totals{margin:14px 0}.totals b,.stats b,#insights b{display:block;font-size:25px;font-weight:540;letter-spacing:-1px;font-variant-numeric:tabular-nums}.bar{gap:0;height:5px}
-footer{font-size:12px;margin:22px 0 36px}.note,.banner,#notice:not(:empty),#alert:not(:empty),#docStatus:not(:empty){padding:15px;background:#202225;border-radius:10px;margin:14px 0;font-size:13px;line-height:1.65;overflow-wrap:anywhere}#alert,#notice,#docStatus{color:#ffd48e}.draft{white-space:pre-wrap}hr{border:none;border-top:1px solid var(--line);margin:19px 0}
+footer{font-size:12px;margin:22px 0 36px}.note,.banner,#notice:not(:empty),#alert:not(:empty),#docStatus:not(:empty){padding:15px;background:#152033;border-radius:10px;margin:14px 0;font-size:13px;line-height:1.65;overflow-wrap:anywhere}#alert,#notice,#docStatus{color:#ffd48e}.draft{white-space:pre-wrap}hr{border:none;border-top:1px solid var(--line);margin:19px 0}
 dialog{width:min(680px,94vw);max-height:88dvh;overflow:auto;color:var(--fg)}dialog::backdrop{background:#000a;backdrop-filter:blur(10px)}#body{overflow-wrap:anywhere;margin-top:18px}#body h3{color:var(--acid);font-size:14px}
-table{width:100%;border-collapse:collapse;table-layout:fixed;margin:15px 0;font-size:12px}th,td{text-align:left;border-bottom:1px solid var(--line);padding:10px 6px;overflow-wrap:anywhere}th{color:var(--muted);background:#222326}#batchInput{height:220px;font:12px var(--mono)}
+table{width:100%;border-collapse:collapse;table-layout:fixed;margin:15px 0;font-size:12px}th,td{text-align:left;border-bottom:1px solid var(--line);padding:10px 6px;overflow-wrap:anywhere}th{color:var(--muted);background:#182236}#batchInput{height:220px;font:12px var(--mono)}
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:16px 0}.stats div{padding:16px 22px;color:var(--muted)}.stats b{color:white}.stats div:nth-child(2) b{color:#82e8b6}.stats div:nth-child(3) b{color:#ffcd74}.stats div:nth-child(4) b{color:#ff908b}
 #history input,#history select{width:auto;margin:0}#history input{margin-right:auto;min-width:240px}#count{margin:18px 0}
-.record{display:grid;grid-template-columns:2fr 1.3fr 1fr auto;gap:9px;align-items:center;text-align:left;width:100%;border-radius:0;border:none;border-top:1px solid var(--line);padding:17px 5px;background:transparent;white-space:normal;overflow-wrap:anywhere}.record:hover{background:#202124}.record span{justify-self:start}.record span:last-child{color:var(--acid)}.record small{display:block;margin-top:3px;font-weight:400}#history.queue #filter,#history.queue #scope{display:none}
+.record{display:grid;grid-template-columns:2fr 1.3fr 1fr auto;gap:9px;align-items:center;text-align:left;width:100%;border-radius:0;border:none;border-top:1px solid var(--line);padding:17px 5px;background:transparent;white-space:normal;overflow-wrap:anywhere}.record:hover{background:#132137}.record span{justify-self:start}.record span:last-child{color:var(--acid)}.record small{display:block;margin-top:3px;font-weight:400}#history.queue #filter,#history.queue #scope{display:none}
 @media(max-width:900px){header>div,main{width:94%}.layout{gap:14px}.layout>article,article{padding:18px}.env{display:none}nav button{padding:10px}.hero{margin:26px 0 20px}.hero p{max-width:390px}#visual{margin:10px -16px 0}}
 @media(max-width:760px){.layout{grid-template-columns:1fr}main,header>div{width:calc(100% - 28px)}header>div{height:auto;flex-wrap:wrap;padding:13px 0 10px;gap:12px}.brand{font-size:21px}.brand svg{width:31px}nav{order:3;width:100%;justify-content:space-between}nav button{font-size:12px;gap:6px;flex:auto;padding:10px 4px}.hero{gap:15px}.hero>.row{width:100%}.hero button{flex:1;padding:10px 7px}.grid{gap:10px;grid-template-columns:1fr 1fr}.samples span{font-size:9px}.samples{padding:8px 10px}.samples select{padding:9px 5px}.samples select,input,textarea,select{font-size:16px}input{padding:11px 9px}#live{scroll-margin-top:12px}.stats,.record{grid-template-columns:1fr 1fr}.stats{gap:8px}.stats div{padding:12px 15px}#insights .row>div{width:46%}#history input{width:100%}#history select{width:100%}#body button,#output button{white-space:normal}dialog{padding:17px}summary small{font-size:8px}h2{font-size:17px}#account{padding:9px}.step{gap:10px}.totals small{font-size:11px}#overview{padding:18px}}
 @media(max-width:400px){summary small,nav svg{display:none}summary:after{margin-left:auto}.samples select{font-size:14px}.grid{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 @media print{*{color:black!important;background:white!important;box-shadow:none!important}body:has(dialog[open]) main>section,header,footer,button,form,.hero,#visual,#overview,.reviewActions a,dialog:not([open]),.reviewActions textarea,.reviewActions select{display:none!important}dialog[open]{position:static;display:block;max-height:none;overflow:visible;width:100%}.layout{display:block}article,dialog{border:none;padding:0}.step{padding-bottom:8px}tr,.step{break-inside:avoid}}
 fieldset{margin-top:18px}legend{margin-top:0} @media(min-width:761px) and (max-height:840px){.hero{margin:18px 0}.hero h1{font-size:39px}header>div{height:60px}fieldset{margin-top:13px}legend{margin-bottom:7px}.layout>article{padding:18px 24px}input{padding:9px 10px}.samples{margin-top:12px}.primary{margin-top:15px}}
-</style><header><div><div class=brand><svg width="36" height="36" viewBox="0 0 36 36"><path fill="currentColor" d="M2 19 13 3h20l-6 8H16l-6 8 5 6h13l-6 8H12Z M15 20l5-6h13l-5 6Z"/></svg>Clearfile</div><nav><button id=new class=active><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M4 4h16v16H4z M8 12h8 M12 8v8"/></svg>New review</button><button id=runs><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M3 12a9 9 0 1 0 3-6.7L3 8m0-5v5h5 M12 7v5l4 2"/></svg>Run history</button><button id=queue><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M3 13l3-8h12l3 8v6H3z M3 13h5l2 3h4l2-3h5"/></svg>Queue</button></nav><div class=right><span class=env>Demo</span><button id=account><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M4 7h16M4 17h16 M9 4v6 M15 14v6"/></svg>Workspace</button></div></div></header><main><div role=status id=alert></div><section id=review><div class="hero row between"><div><h1>Vendor onboarding<span>.</span></h1><p>Verify a US supplier’s identity, bank details and supporting documents.</p></div><div class=row><button id=rules><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M12 3l8 3v5q0 6-8 10-8-4-8-10V6z M8.5 11l2.4 2.4 4.7-5"/></svg>Policy & records</button><button id=batch><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M3 14v6h18v-6 M12 15V3 M7 8l5-5 5 5"/></svg>Import batch</button></div></div>
-<div class=layout><article><form id=form novalidate><div class="row between"><h2><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M4 21V4h11v17M15 9h5v12M8 8h3M8 12h3M8 16h3M2 21h20"/></svg>Vendor details</h2><button type=button id=clear class=link>Clear form</button></div>
-<div id=trace></div><div class=samples><span>Sample scenario</span><select aria-label="Example submission" id=sample></select></div>
-<details id=docs><summary><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M3 14v6h18v-6 M12 15V3 M7 8l5-5 5 5"/></svg>Attach evidence <small>PDF · JPG · PNG · TXT</small></summary><p>Use fictional documents only. Extracted text goes to the review server. Original files stay on this device.</p><div class=grid><label>Tax registration<input type=file id=Tax accept=".pdf,.jpg,.jpeg,.png,.txt"></label><label>Bank confirmation<input type=file id=Bank accept=".pdf,.jpg,.jpeg,.png,.txt"></label></div>
+@media screen{
+body{background:#040810;font-family:Inter,"SF Pro Display","Segoe UI",Arial,sans-serif}
+#sky{position:absolute;top:0;width:100%;height:370px;pointer-events:none;z-index:-1;mask-image:linear-gradient(black 70%,transparent)}
+header{background:#03071273;border-bottom:1px solid #ffffff10;backdrop-filter:blur(16px)}
+main,header>div{width:min(1184px,91%)}
+header>div{height:74px}.brand{font-size:25px;letter-spacing:-1.25px}.brand svg{color:#80b6ff;filter:drop-shadow(0 0 12px #337eff77)}
+nav{background:#08101bb0;padding:4px;border:1px solid #ffffff1a;border-radius:30px}
+nav button,nav button:hover,nav button.active,#account{border-radius:30px;padding:9px 16px}
+nav button.active{background:linear-gradient(#223654,#15233a);border-color:#a9cdff35;box-shadow:inset 0 1px #fff1,0 2px 6px #0002}
+nav button:hover,#account:hover,button:hover,select:hover{background-color:#1b2d45;border-color:#7497d388}
+.env{color:#c1cbde;font:500 12px Arial;letter-spacing:0;text-transform:none}.env:before{background:#6cf1c9;box-shadow:0 0 9px #63f6bf88}
+.hero{min-height:167px;margin:0;padding:39px 0 29px;align-items:end}
+h1,.hero h1{letter-spacing:-.059em;font-size:clamp(40px,4.1vw,61px);font-weight:500;line-height:1.08}
+.hero p{font-size:15px;color:#b3bfd5;max-width:545px;line-height:1.55}
+.hero button,#rules,#account{background:#091225ab;backdrop-filter:blur(16px);border:1px solid #d3e6ff35;border-radius:24px;padding:11px 16px;box-shadow:inset 0 1px #ffffff08}
+.hero button:hover,#rules:hover,#account:hover{background:#20334e}
+.hero>.row{margin-bottom:3px}
+.layout{grid-template-columns:1.06fr 1fr;gap:22px}
+article,.layout>article,dialog,.stats div,#overview{border:1px solid #a6c4ff2b;border-radius:22px;background:linear-gradient(145deg,#101928f5,#090f1bf7 72%);box-shadow:inset 0 1px #ffffff08,0 18px 50px #0002;padding:25px 28px}
+dialog{background:#0d1624}
+#live{position:relative;overflow:hidden;background:linear-gradient(165deg,#142747e6,#0a1120f7 41%,#090f1b);scroll-margin:16px}
+#live:before{content:"";position:absolute;top:0;left:12%;width:76%;height:1px;background:linear-gradient(90deg,transparent,#91d2ff,transparent)}
+h2{font-size:20px;letter-spacing:-.65px;font-weight:550}h2 svg{width:21px;height:21px}
+.formhead{gap:10px;padding-bottom:18px;border-bottom:1px solid var(--line)}
+.samples{margin:0 0 0 auto;padding:0;border:0;background:none}.samples span{display:none}
+.samples select{width:165px;background:#192940;color:#d3e7ff;border-radius:21px;padding:8px 12px;font-size:13px;border-color:#8ebbff36;cursor:pointer}
+.link{color:#9aacc6;padding:7px 3px}
+fieldset{margin-top:20px}legend{color:#97b9eb;font:550 11px/1.4 Arial;letter-spacing:1.45px;margin:0 0 12px}legend svg{color:#97b9eb;width:16px;height:16px}
+.grid{margin-top:13px;gap:15px}label{color:#b2c0d6;font-size:13px}
+input,textarea,select{background:#050b15b0;border:1px solid #a6c7ff2b;box-shadow:inset 0 2px 5px #0001;padding:10px 13px;border-radius:10px;margin-top:6px;font-size:14px}
+input:hover{border-color:#80afff55}input:focus,select:focus{box-shadow:0 0 0 3px #5d99ff20}
+details{margin-top:20px;border:1px dashed #6385b073;background:#568dff09;border-radius:12px;color:#c2dafe}
+summary{padding:13px 0}summary small{font:11px Arial;color:#95a9c8}summary:after{color:#8ebeff}
+details:hover,details[open]{background:#619fff10;border-color:#7babee98}
+.primary{background:linear-gradient(175deg,#488fff,#2366ed 72%);color:white;border:1px solid #6fa8ff;box-shadow:inset 0 1px #ffffff50,0 6px 23px #1d68ff38;letter-spacing:-.18px;padding:14px;border-radius:13px;margin-top:18px}
+.primary:hover{background:linear-gradient(#63a3ff,#3577fb);box-shadow:0 4px 32px #267aff55}
+#visual{background:radial-gradient(ellipse closest-side,#184dac39,transparent 120%);height:184px;margin:10px -28px 0;mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent)}
+.seal{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:24px;width:min(10%,44px);color:#eff8ff;filter:drop-shadow(0 0 8px rgb(var(--ink)))}
+#stageLabel,#counter{color:#a8bfdf;bottom:10px}#stageLabel{left:29px}#counter{right:29px}
+.track{margin:7px 0 22px;gap:6px}.track i,.bar{background:#202d44}.track i:after{background:#65a6ff}
+.step{padding-bottom:19px;gap:15px}.step b{font-size:15px;font-weight:550;letter-spacing:-.24px}.step p{font-size:13px;color:#95a5be}
+.num,.Ready{background:#15233a;color:#a8cdff;border:1px solid #80b7ff40}.num{height:33px;width:33px}
+.step:not(:last-child):before{left:16px;top:33px;background:#26374f}
+#overview{margin-top:16px;padding:17px 24px}.totals b{font-size:22px}.totals{margin:10px 0}
+#alert:not(:empty){position:relative}#history .hero p{max-width:485px}#output{overflow-wrap:anywhere}
+#live:has(.Approved) .done:after{background:#5de2ac}#live:has(.Rejected) .done:after{background:#ff908b}#live:has(.Pending) .done:after{background:#ffcd74}
+@media(min-width:761px) and (max-height:900px){
+header>div{height:64px}.hero{min-height:139px;padding:29px 0 23px}.hero h1{font-size:46px}
+#sky{height:309px}.layout>article,#live{padding:20px 24px}.formhead{padding-bottom:13px}fieldset{margin-top:15px}legend{margin-bottom:7px}.grid{margin-top:10px}input{padding:8px 12px;margin-top:4px}details{margin-top:15px}summary{padding:11px 0}.primary{margin-top:14px;padding:12px}#visual{height:144px}.step{padding-bottom:14px}.step p{margin-top:1px}.track{margin:4px 0 16px}
+}
+@media(max-width:1050px){main,header>div{width:94%}.layout>article,#live{padding:20px}.layout{gap:14px}.hero p{max-width:400px}.formhead h2 svg,.env{display:none}.samples select{width:135px}.hero button,#rules,#account,nav button,nav button.active,nav button:hover{padding:9px 11px}#visual{margin-inline:-20px}}
+@media(max-width:850px){.formhead h2{font-size:17px}.formhead{gap:6px}.hero p{max-width:345px}.hero h1{font-size:38px}.samples select{width:121px;padding:8px}.grid{gap:9px}.layout>article,#live{padding:17px}.hero button,#rules{padding:10px}}
+@media(max-width:760px){
+#sky{height:340px;top:45px;width:100%;mask-image:linear-gradient(transparent,black 16%,#000 76%,transparent)}
+header>div,main{width:calc(100% - 32px)}header>div{height:auto;gap:10px;padding:10px 0 12px}.brand{font-size:22px}
+header{background:#050911a8}#account{font-size:12px}nav{padding:3px;gap:0}nav button,nav button.active,nav button:hover{padding:8px 3px;gap:5px}
+.hero{padding:32px 0 20px;min-height:0;gap:17px}.hero h1{font-size:clamp(28px,8.85vw,45px);text-shadow:0 1px 17px #000b}.hero p,#history .hero p{max-width:315px;font-size:13px;line-height:1.5;color:#c4d2e6;margin-top:10px}
+.hero button,#rules{font-size:12px;padding:10px 7px;background:#101b2cc4}.hero>.row{margin:0}
+.layout{grid-template-columns:minmax(0,1fr)}.layout>article,#live,#overview{border-radius:18px;padding:17px}
+.formhead{padding-bottom:14px}.formhead h2{font-size:17px}.samples select{width:125px;font-size:12px}
+fieldset{margin-top:17px}legend{margin-bottom:9px}.grid{margin-top:11px}input,select{font-size:16px;padding:10px;margin-top:4px}
+.launch{position:sticky;bottom:0;padding:18px 0 max(12px,env(safe-area-inset-bottom));background:linear-gradient(transparent,#0a111e 22%);margin-bottom:-10px;z-index:1}.launch .primary{margin:0}
+#visual{height:154px;margin:8px -17px 0}#stageLabel{left:17px}#counter{right:17px}.step{gap:12px}.seal{width:36px}
+#history article{padding:16px}#history input{min-width:0}#history .record{gap:13px}#history .stats div{padding:14px}#docs summary:after{margin-left:auto}#examples button{padding:10px 8px}
+}
+@media(max-width:370px){.formhead h2{width:100%}.samples{margin:4px 0 0}.samples select{width:175px}.hero button svg,#rules svg{display:none}}
+}
+@media print{#sky{display:none}}
+</style><canvas id=sky aria-hidden=true></canvas><header><div><div class=brand><svg width="36" height="36" viewBox="0 0 36 36"><path fill="currentColor" d="M2 19 13 3h20l-6 8H16l-6 8 5 6h13l-6 8H12Z M15 20l5-6h13l-5 6Z"/></svg>Clearfile</div><nav><button id=new class=active><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M4 4h16v16H4z M8 12h8 M12 8v8"/></svg>New review</button><button id=runs><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M3 12a9 9 0 1 0 3-6.7L3 8m0-5v5h5 M12 7v5l4 2"/></svg>Run history</button><button id=queue><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M3 13l3-8h12l3 8v6H3z M3 13h5l2 3h4l2-3h5"/></svg>Queue</button></nav><div class=right><span class=env>Sandbox</span><button id=account><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M4 7h16M4 17h16 M9 4v6 M15 14v6"/></svg>Workspace</button></div></div></header><main><div role=status id=alert></div><section id=review><div class="hero row between"><div><h1>Vendor onboarding</h1><p>Check US business records, bank ownership and supporting evidence.</p></div><div class=row><button id=rules><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M12 3l8 3v5q0 6-8 10-8-4-8-10V6z M8.5 11l2.4 2.4 4.7-5"/></svg>Policy & records</button><button id=batch><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M3 14v6h18v-6 M12 15V3 M7 8l5-5 5 5"/></svg>Import batch</button></div></div>
+<div class=layout><article><form id=form novalidate><div class="row between formhead"><h2><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M4 21V4h11v17M15 9h5v12M8 8h3M8 12h3M8 16h3M2 21h20"/></svg>Vendor details</h2><div class=samples><span>Scenario</span><select aria-label="Example submission" id=sample></select></div>
+<button type=button id=clear class=link>Reset</button></div>
+<div id=trace></div><fieldset><legend><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M5 3h9l5 5v13H5zM14 3v6h5 M9 13h6M9 17h4"/></svg>Business identity</legend><label>Registered legal name<input maxlength=100 placeholder="Business name"></label><div class=grid ><label>Contact email<input type=email maxlength=130 placeholder="ap@company.example"></label><label>US tax ID (EIN)<input maxlength=15 placeholder="XX-XXXXXXX"></label></div></fieldset>
+<fieldset><legend><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M2 9l10-6 10 6H2z M6 12v6M12 12v6M18 12v6M3 21h18"/></svg>Bank confirmation</legend><label>Account holder<input maxlength=100 placeholder="Name on bank letter"></label><div class=grid ><label>Last four digits<input inputmode=numeric maxlength=4 placeholder=0000></label><label>Evidence reference<input maxlength=24 placeholder=BK-000></label></div></fieldset>
+<details id=docs><summary><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M3 14v6h18v-6 M12 15V3 M7 8l5-5 5 5"/></svg>Add documents <small>PDF · JPG · PNG · TXT</small></summary><p>Use fictional documents only. Extracted text goes to the review server. Original files stay on this device.</p><div class=grid><label>Tax registration<input type=file id=Tax accept=".pdf,.jpg,.jpeg,.png,.txt"></label><label>Bank confirmation<input type=file id=Bank accept=".pdf,.jpg,.jpeg,.png,.txt"></label></div>
 <div id=docStatus role=status></div><div id=readout></div><div class=row id=examples><button type=button id=demo>Load sample PDFs</button><button type=button id=ocr>Try scanned letter</button><a download href="data:application/pdf;base64,JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3VyY2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAovQmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEgL1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9udCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9TdWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMgOCAwIFIgL01lZGlhQm94IFsgMCAwIDU0MCAzMDAgXSAvUGFyZW50IDcgMCBSIC9SZXNvdXJjZXMgPDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1hZ2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2JqCjUgMCBvYmoKPDwKL1BhZ2VNb2RlIC9Vc2VOb25lIC9QYWdlcyA3IDAgUiAvVHlwZSAvQ2F0YWxvZwo+PgplbmRvYmoKNiAwIG9iago8PAovQXV0aG9yIChhbm9ueW1vdXMpIC9DcmVhdGlvbkRhdGUgKEQ6MjAyNjEyMzAyMDMzMzMrMDAnMDAnKSAvQ3JlYXRvciAoYW5vbnltb3VzKSAvS2V5d29yZHMgKCkgL01vZERhdGUgKEQ6MjAyNjEyMzAyMDMzMzMrMDAnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExhYiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAodW5zcGVjaWZpZWQpIC9UaXRsZSAoRmljdGlvbmFsIHN1cHBsaWVyIGV2aWRlbmNlKSAvVHJhcHBlZCAvRmFsc2UKPj4KZW5kb2JqCjcgMCBvYmoKPDwKL0NvdW50IDEgL0tpZHMgWyA0IDAgUiBdIC9UeXBlIC9QYWdlcwo+PgplbmRvYmoKOCAwIG9iago8PAovRmlsdGVyIFsgL0FTQ0lJODVEZWNvZGUgL0ZsYXRlRGVjb2RlIF0gL0xlbmd0aCAzMzYKPj4Kc3RyZWFtCkdhcm88OkpcaG0mQjQsOidecXRHL2olTzZRJzRhQjtkRVQwUmgxWD89ZGloIlYtcTBcR00sPDcidURaLW0oVzRAUjM+KypqUTooYTREQmFhIVxzPE8nU2xgbStqdXNEO1s9YCVJR20lYWNITVhZJykqUHFLP19LRDJSbSohQEYybihfQ1dQO2A0alxMY1kpYDg2SiZgcHE4ISxpRWp0Ti9JRyROZmNzLF9dZDMsIlY5WE9IPSZQNVsiJmgsKHI8MlJfZTFqTnFNR2tsNyJjTGI1SnJSVk5PL00/T0JnXTlLXFBiXiorR3Q1W3JQWUQsQ1YqRjIwXVc+XlldQTtMaiNTWj9eZjNNczo+TVRBQW1jazFvXHEhIk0sWWYrOWFqUmA6Q0IhcTArb2wtLUVPTmVIPkpBKiw+PTFuMlNZWFRRO1k+JGwiN0hKX0h1N2F+PmVuZHN0cmVhbQplbmRvYmoKeHJlZgowIDkKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDYxIDAwMDAwIG4gCjAwMDAwMDAxMDIgMDAwMDAgbiAKMDAwMDAwMDIwOSAwMDAwMCBuIAowMDAwMDAwMzIxIDAwMDAwIG4gCjAwMDAwMDA1MTQgMDAwMDAgbiAKMDAwMDAwMDU4MiAwMDAwMCBuIAowMDAwMDAwODYyIDAwMDAwIG4gCjAwMDAwMDA5MjEgMDAwMDAgbiAKdHJhaWxlcgo8PAovSUQgCls8N2M5ZmNjYjUzOWQxNDk1YmE5NzczZWU2MzcxYTM5ODg+PDdjOWZjY2I1MzlkMTQ5NWJhOTc3M2VlNjM3MWEzOTg4Pl0KJSBSZXBvcnRMYWIgZ2VuZXJhdGVkIFBERiBkb2N1bWVudCAtLSBkaWdlc3QgKG9wZW5zb3VyY2UpCgovSW5mbyA2IDAgUgovUm9vdCA1IDAgUgovU2l6ZSA5Cj4+CnN0YXJ0eHJlZgoxMzQ3CiUlRU9GCg==">Tax PDF</a><a download href="data:application/pdf;base64,JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3VyY2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAovQmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEgL1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9udCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9TdWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMgOCAwIFIgL01lZGlhQm94IFsgMCAwIDU0MCAzMDAgXSAvUGFyZW50IDcgMCBSIC9SZXNvdXJjZXMgPDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1hZ2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2JqCjUgMCBvYmoKPDwKL1BhZ2VNb2RlIC9Vc2VOb25lIC9QYWdlcyA3IDAgUiAvVHlwZSAvQ2F0YWxvZwo+PgplbmRvYmoKNiAwIG9iago8PAovQXV0aG9yIChhbm9ueW1vdXMpIC9DcmVhdGlvbkRhdGUgKEQ6MjAyNjEyMzAyMDMzMzMrMDAnMDAnKSAvQ3JlYXRvciAoYW5vbnltb3VzKSAvS2V5d29yZHMgKCkgL01vZERhdGUgKEQ6MjAyNjEyMzAyMDMzMzMrMDAnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExhYiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAodW5zcGVjaWZpZWQpIC9UaXRsZSAoRmljdGlvbmFsIHN1cHBsaWVyIGV2aWRlbmNlKSAvVHJhcHBlZCAvRmFsc2UKPj4KZW5kb2JqCjcgMCBvYmoKPDwKL0NvdW50IDEgL0tpZHMgWyA0IDAgUiBdIC9UeXBlIC9QYWdlcwo+PgplbmRvYmoKOCAwIG9iago8PAovRmlsdGVyIFsgL0FTQ0lJODVEZWNvZGUgL0ZsYXRlRGVjb2RlIF0gL0xlbmd0aCAzMzUKPj4Kc3RyZWFtCkdhcm88NXU1P18mO0JUTyglOChIUUNWYStiLGx0bDYuWFcmLUI2J0NEUkNabVpiWlRiPVlXM3BSRVFYb2h0dThAI2Y3PlBma3VAN0A5YUEiVGZRIWlgX1s7WSQ6Nkk5YVEyKmkjMCtjUSkzXDFcMk0nRUI3WS5uXnMqPXMnbVola0AwS0RHUzQuWXBkIyM+Qk8oMD1YSzJKPD9Fb2xmKlZxblpOKV1nSWQ+JWNRTTY4O0J1J1AvP0hQLFVNTjZDImorJlpjQ2hpblk1Q1olZ1VSNUM1W0RCUmlTO3BUMS9aJGA5W2Y5ZyRSL3IjQTkmMGlyQVpxbyhuWD5bKzImKDFNIlt1PU86dUFoanNbPlVRQC5zKmRxQ2o9Tm88aS5UOzFIcVkyPVchK1hWTFs2ZTAkUUEpRFRXLWtdX2paVFZBNStncFpwXT4xOUNuOn4+ZW5kc3RyZWFtCmVuZG9iagp4cmVmCjAgOQowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwNjEgMDAwMDAgbiAKMDAwMDAwMDEwMiAwMDAwMCBuIAowMDAwMDAwMjA5IDAwMDAwIG4gCjAwMDAwMDAzMjEgMDAwMDAgbiAKMDAwMDAwMDUxNCAwMDAwMCBuIAowMDAwMDAwNTgyIDAwMDAwIG4gCjAwMDAwMDA4NjIgMDAwMDAgbiAKMDAwMDAwMDkyMSAwMDAwMCBuIAp0cmFpbGVyCjw8Ci9JRCAKWzw2YmRlOTlkY2Y3M2Y1OTRhMTJlZTgyMGMxNGFlYjY1ZT48NmJkZTk5ZGNmNzNmNTk0YTEyZWU4MjBjMTRhZWI2NWU+XQolIFJlcG9ydExhYiBnZW5lcmF0ZWQgUERGIGRvY3VtZW50IC0tIGRpZ2VzdCAob3BlbnNvdXJjZSkKCi9JbmZvIDYgMCBSCi9Sb290IDUgMCBSCi9TaXplIDkKPj4Kc3RhcnR4cmVmCjEzNDYKJSVFT0YK">Bank PDF</a></div></details>
-<fieldset><legend><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M5 3h9l5 5v13H5zM14 3v6h5 M9 13h6M9 17h4"/></svg>Business identity</legend><label>Registered legal name<input maxlength=100 placeholder="Business name"></label><div class=grid style="margin-top:16px"><label>Contact email<input type=email maxlength=130 placeholder="ap@company.example"></label><label>US tax ID (EIN)<input maxlength=15 placeholder="XX-XXXXXXX"></label></div></fieldset>
-<fieldset><legend><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M2 9l10-6 10 6H2z M6 12v6M12 12v6M18 12v6M3 21h18"/></svg>Bank confirmation</legend><label>Account holder<input maxlength=100 placeholder="Name on bank letter"></label><div class=grid style="margin-top:16px"><label>Last four digits<input inputmode=numeric maxlength=4 placeholder=0000></label><label>Evidence reference<input maxlength=24 placeholder=BK-000></label></div></fieldset>
-<button id=start class=primary>Run verification →</button></form></article>
-<div><article id=live><div class="row between"><h2><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M3 8V3h5M16 3h5v5M3 16v5h5M16 21h5v-5M2 12h20"/></svg>Live verification</h2><span class=badge id=status>Ready</span></div><div id=visual aria-hidden=true><canvas id=art></canvas><span id=stageLabel>STANDBY</span><span id=counter>00 / 05</span></div><div class=track id=track aria-hidden=true></div><div id=steps aria-live=polite></div><div id=output></div></article>
+<div class=launch><button id=start class=primary>Run verification →</button></div></form></article>
+<div><article id=live><div class="row between"><h2><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M3 8V3h5M16 3h5v5M3 16v5h5M16 21h5v-5M2 12h20"/></svg>Verification</h2><span class=badge id=status>Ready</span></div><div id=visual aria-hidden=true><canvas id=art></canvas><svg class=seal viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M24 4C18 9 12 10 7 11v11q0 15 17 22 17-7 17-22V11Q30 9 24 4Z"/><path id=mark d="M16 24l6 6 11-12"/></svg><span id=stageLabel>STANDBY</span><span id=counter>00 / 05</span></div><div class=track id=track aria-hidden=true></div><div id=steps aria-live=polite></div><div id=output></div></article>
 <article id=overview></article><article hidden><b>How decisions work</b><p>Matching records pass. Missing or stale evidence goes to review. An inactive entity or a confirmed ownership conflict blocks the submission.</p></article></div></div></section>
 <section hidden id=history><div class="hero row between"><div><h1>Run history</h1><p>Open a review to inspect its evidence, decision and vendor response.</p></div><div class=row><button id=export>Export filtered CSV</button><button id=refresh>Refresh</button></div></div><article id=insights></article><div id=stats class=stats></div><article><div class="row between" style="margin-bottom:15px"><input id=query placeholder="Find vendor, run or batch" aria-label=Search><select id=scope aria-label="Review scope"><option>All runs</option><option>Latest per case</option></select><select id=filter aria-label="Decision filter"><option>All decisions</option><option>Approved</option><option>Pending</option><option>Rejected</option></select></div><p id=count></p><div id=list></div></article></section>
 <footer>Demo environment · Fictional US tax and bank records · Use test data only. Server history · Latest 100 review events. No payments or emails are sent.</footer>
 <dialog id=modal><div class="row between"><h2 id=heading></h2><button id=close>Close</button></div><div id=body></div></dialog></main>
 <script>(()=>{
-const canvas=document.querySelector('#art'),ctx=canvas.getContext('2d'),reduce=matchMedia('(prefers-reduced-motion: reduce)')
-let width,height,last=-1,hover=0,drift=0
-function fit(){const box=canvas.getBoundingClientRect(),dpi=Math.min(devicePixelRatio,2);width=box.width;height=box.height;canvas.width=width*dpi;canvas.height=height*dpi;ctx.setTransform(dpi,0,0,dpi,0,0);draw(0)}
-function draw(ms){
- if(!width||!height)return
- const state=document.getElementById('status').textContent,run=/Running|server/.test(state),t=reduce.matches?0:ms/1000,ink=state==='Rejected'?'255,103,99':state==='Pending'?'255,187,73':state==='Approved'?'84,247,171':'201,255,73',c=a=>'rgba('+ink+','+a+')'
- ctx.clearRect(0,0,width,height);ctx.save();ctx.translate(width/2,height*.52)
- const scale=Math.min(width/410,height/160);ctx.scale(scale,scale)
- const glow=ctx.createRadialGradient(0,7,0,0,0,155)
- glow.addColorStop(0,c(.24));glow.addColorStop(.58,c(.055));glow.addColorStop(1,c(0));ctx.fillStyle=glow;ctx.fillRect(-165,-120,330,240)
- drift+=(hover-drift)*.09
- for(let n=-1;n<=1;n+=2){
- for(let i=0;i<45;i++){
- ctx.beginPath()
- for(let j=0;j<=78;j++){
- const x=j*4,y=(i-22)*1.72*Math.sin(.017*x+.3)+Math.sin(.026*x+t*.38+i*.058)*22+6
- const X=n*(x+28)
- if(!j)ctx.moveTo(X,y);else ctx.lineTo(X,y)
- }
- ctx.strokeStyle=c(.045+.038*Math.cos(i*.65-t));ctx.lineWidth=.8;ctx.stroke()
- }
- for(let j=0;j<80;j++){
- const x=(j*107+t*13)%275
- ctx.fillStyle=c(.09+.43*(1+Math.sin(j*11+t*1.5))/2)
- ctx.fillRect(n*(50+x),Math.sin(j*313)*64,1.2,1.2)
- }
- }
- ctx.translate(drift*6,Math.sin(t*1.3)*3)
- for(let i=0;i<4;i++){
- ctx.save()
- const y=31-i*(18+Math.sin(t*1.2)*1.45)
- ctx.transform(.78,.34+drift*.04,-.78,.34,0,y)
- ctx.beginPath();ctx.roundRect(-61,-46,122,92,11)
- const g=ctx.createLinearGradient(-60,46,60,-46)
- g.addColorStop(0,c(.28));g.addColorStop(.4,'rgba(26,33,22,.94)');g.addColorStop(1,c(.45))
- ctx.fillStyle=g;ctx.shadowColor=c(.6);ctx.shadowBlur=run?18:8;ctx.fill()
- ctx.lineWidth=i===3?2:1.25;ctx.strokeStyle=c(i===3?.95:.72);ctx.stroke();ctx.shadowBlur=0
- ctx.clip()
- if(i===3){
- ctx.fillStyle=c(.9);ctx.fillRect(-43,-29,23,20);ctx.fillRect(-11,-28,48,4);ctx.fillRect(-11,-18,32,3)
- for(let k=0;k<4;k++){ctx.fillStyle=c(.62);ctx.fillRect(-43,2+k*8,k===3?55:85,2.3)}
- const x=((t*(run?120:36))%185)-90,beam=ctx.createLinearGradient(x-30,0,x+3,0);beam.addColorStop(0,c(0));beam.addColorStop(1,c(.68));ctx.fillStyle=beam;ctx.fillRect(x-30,-46,33,92);ctx.fillStyle='white';ctx.fillRect(x,-46,1.5,92)
- }
- ctx.restore()
- }
- ctx.restore()
+const sky=document.getElementById('sky'),cv=document.getElementById('art'),reduce=matchMedia('(prefers-reduced-motion: reduce)')
+let seed=69
+const rand=()=>((seed=Math.imul(seed,1664525)+1013904223>>>0)/4294967296)
+const {cos,sin,abs,exp,PI}=Math,noise=Float32Array.from({length:65536},rand)
+function n(x,y){
+ const i=Math.floor(x),j=Math.floor(y),k=(i+j*256)&65535
+ let a=x-i,b=y-j;a*=a*(3-2*a);b*=b*(3-2*b)
+ return (1-b)*((1-a)*noise[k]+a*noise[(k+1)&65535])+b*((1-a)*noise[(k+256)&65535]+a*noise[(k+257)&65535])
 }
-canvas.onpointermove=e=>hover=e.offsetX/width*2-1
-canvas.onpointerleave=()=>hover=0
-new ResizeObserver(fit).observe(canvas);fit()
-function tick(t){if(t-last>40&&!document.hidden&&canvas.offsetWidth&&!reduce.matches){draw(t);last=t}requestAnimationFrame(tick)}
-requestAnimationFrame(tick)
-new MutationObserver(()=>draw(performance.now())).observe(document.querySelector('#status'),{childList:true})
+function horizon(){
+ const w=sky.width=Math.min(2560,sky.clientWidth*1.6),h=sky.height=540,g=sky.getContext('2d'),img=g.createImageData(w,h),d=img.data
+ for(let j=0,k=0;j<h;j++)for(let i=0;i<w;i++){
+ const x=i/w,y=j/h,u=x-.795,v=y-(.34+1.36*u*u-.22*u),a=abs(v),sun=x-.693,
+ f=n(x*11,y*18),cl=n(40*x+4*f,64*v+f*8)*.48+n(103*x,160*v+8*f)*.23+n(240*x,370*v)*.16+n(610*x,840*v)*.13,
+ dust=rand(),star=dust>.9985&&v<0?rand()**2*210:0,
+ glow=exp(-a*10)*(v<0?1:.5+cl*cl)*(1.22-.4*abs(u)),edge=exp(-a*172)*(.76+f*.42),
+ flare=exp(-Math.sqrt(20*sun*sun+v*v)*16)+.48*exp(-a*360-abs(sun)*11),
+ fog=v<0?(f*.6+cl*.4)*exp(-a*4):exp(-a*8)*Math.max(0,(cl-.42)*3),
+ fade=Math.min(1,Math.max(0,(x-.14)*2),Math.max(0,(.98-y)*2.35)),
+ light=star+3*dust+255*flare+160*edge
+ d[k++]=4+fade*(light+glow*15+fog*19)
+ d[k++]=8+fade*(light+glow*81+fog*61+edge*67+flare*100)
+ d[k++]=16+fade*(light+glow*209+fog*124+edge*70+flare*172)
+ d[k++]=255
+ }
+ g.putImageData(img,0,0)
+}
+new ResizeObserver(horizon).observe(sky)
+const g=cv.getContext('2d'),st=document.getElementById('status'),mark=document.getElementById('mark')
+let w,h,visible=false,last=-100,phase=0,prev,frame
+const stars=Array.from({length:235},()=>[rand()-.5,rand()-.5,rand()])
+function render(ms){
+ if(!w||!h)return
+ const state=st.classList[1],run=state==='Running',ink=({Pending:'255,182,65',Rejected:'255,103,121',Approved:'54,240,172',Error:'255,103,121'})[state]||'68,146,255'
+ if(prev!==state){
+ cv.parentElement.style.setProperty('--ink',ink)
+ mark.setAttribute('d',({Pending:'M24 16v9m0 6v.1',Rejected:'M18 18l12 12m0-12L18 30',Running:'M15 23h18',Error:'M24 16v9m0 6v.1'})[state]||'M16 24l6 6 11-12')
+ prev=state
+ }
+ if(!reduce.matches)phase+=Math.min(ms-last,70)*(run?.004:.00068)
+ last=ms
+ const t=phase,c=a=>'rgba('+ink+','+a+')',R=h*.349
+ g.clearRect(0,0,w,h);g.save();g.translate(w/2,h/2)
+ g.globalCompositeOperation='lighter'
+ for(const [x,y,z] of stars){g.fillStyle=c(.18+.18*sin(t*3+z*271));g.fillRect(x*w,y*h,z*1.7,z*1.7)}
+ for(let l=0;l<30;l++){
+ g.beginPath()
+ for(let i=-w/2;i<=w/2;i+=3){
+ const amp=Math.min(1,abs(i)/R)*h*.16
+ const dy=amp*(sin(i*.021+t+l*.055)+.48*cos(i*.036-1.5*t+l*.09))
+ g.lineTo(i,dy)
+ }
+ g.lineWidth=.65;g.strokeStyle=c(.105);g.stroke()
+ }
+ const aura=g.createRadialGradient(0,0,0,0,0,R*1.55)
+ ;[[0,.17],[.46,.19],[.6,.55],[.63,.92],[.68,.38],[.8,.09],[1,0]].forEach(([p,a])=>aura.addColorStop(p,c(a)))
+ g.fillStyle=aura;g.fillRect(-2*R,-2*R,4*R,4*R)
+ for(let k=0;k<44;k++){
+ g.beginPath()
+ for(let j=0;j<=160;j++){
+ const a=j*PI/80,b=k*PI/22,r=R*(1+.11*sin(3*a+t+b)+.063*cos(5*a-2*t+b*2)+.04*sin(2*a-t))
+ g.lineTo(cos(a)*r,sin(a)*r)
+ }
+ g.strokeStyle=c(.096);g.lineWidth=.74;g.stroke()
+ }
+ for(let k=0;k<3;k++){
+ const a=t*(k+1)*.61+k*2.2,r=R*(1.23+k*.075)
+ g.beginPath();g.arc(0,0,r,a-1.4,a);g.strokeStyle=c(.48);g.stroke()
+ g.beginPath();g.arc(r*cos(a),r*sin(a),1.7,0,2*PI);g.fillStyle='#ddf7ff';g.fill()
+ }
+ g.restore()
+}
+function loop(ms){if(!visible||reduce.matches)return;if(ms-last>=32)render(ms);frame=requestAnimationFrame(loop)}
+function start(){cancelAnimationFrame(frame);render(performance.now());if(visible&&!reduce.matches)frame=requestAnimationFrame(loop)}
+new ResizeObserver(()=>{w=cv.clientWidth;h=cv.clientHeight;const ratio=Math.min(devicePixelRatio,2);cv.width=w*ratio;cv.height=h*ratio;g.setTransform(ratio,0,0,ratio,0,0);start()}).observe(cv)
+new IntersectionObserver(e=>{visible=e[0].isIntersecting;start()}).observe(cv)
+reduce.addEventListener('change',start);new MutationObserver(start).observe(st,{attributes:true})
 })()
 </script><script defer src="https://cdn.jsdelivr.net/npm/tesseract.js@7.0.0/dist/tesseract.min.js"></script><script type=module>
 const labels=['Legal name','Contact','EIN','Account holder','Last four','Bank reference']
@@ -305,7 +397,7 @@ async function api(path,data={}){
  if(!result.ok)throw Error(body.error||'Request failed')
  return body
 }
-function warn(e){$('alert').textContent=e?.message||e||''}
+function warn(e){$('alert').textContent=e?.message==='Failed to fetch'?'Connection interrupted. Check run history before retrying.':e?.message||e||''}
 async function sync(){try{history=await api('history');overview();render();warn('')}catch(e){warn(e)}}
 const notes=['Check required fields and formats.','Compare the legal name and entity status.','Check ownership, account digits and evidence age.','Compare documents and prior approvals.','Explain the result and prepare a reply.']
 function steps(log,active=false){
@@ -349,7 +441,7 @@ busy=true;reset();warn('')
 const data=fields.map(f=>f.value.trim()),log=[]
 const lock=[...document.querySelectorAll('form input,form button,form select,nav button,#batch')]
 lock.forEach(x=>x.disabled=true);$('start').textContent='Verifying…'
-if(!vendor&&innerWidth<791)$('live').scrollIntoView({behavior:'smooth'})
+if(!vendor&&($('live').getBoundingClientRect().top<0||innerWidth<791))$('live').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})
 try{
 const docs=Object.values(files)
 if(vendor){
@@ -372,7 +464,7 @@ progress(4);$('steps').innerHTML=steps(log.slice(0,4),true);await new Promise(re
 progress(5)
 $('steps').innerHTML=steps(log);status(r.state);output($('output'),r)
 storeRuns([r]);sourceRun=null;$('trace').replaceChildren()
-} catch(error){warn(error);status('Error');$('output').textContent=error.message}
+} catch(error){warn(error);status('Error');$('output').textContent=$('alert').textContent}
 finally{busy=false;lock.forEach(x=>x.disabled=false);if($('start'))$('start').textContent=vendor?'Submit corrections →':'Run verification →'}
 }
 function render(){
